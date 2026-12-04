@@ -1,14 +1,26 @@
-import mark from "@/assets/servitec-mark.png.asset.json";
+import logo from "@/assets/logo-servitec.png.asset.json";
+import gear from "@/assets/servitec-engranaje.png.asset.json";
 import { cn } from "@/lib/utils";
 
+/** Full logo for light surfaces (header). */
 export function Logo({ className }: { className?: string }) {
   return (
+    <img
+      src={logo.url}
+      alt="Servitec"
+      width={919}
+      height={240}
+      className={cn("h-11 w-auto sm:h-12", className)}
+    />
+  );
+}
+
+/** Gear with a light wordmark, for dark surfaces where the steel lettering would not read. */
+export function LogoOnDark({ className }: { className?: string }) {
+  return (
     <span className={cn("inline-flex items-center gap-3", className)}>
-      <img src={mark.url} alt="" width={40} height={40} className="size-9 object-contain" />
-      <span className="flex flex-col leading-none">
-        <span className="font-display text-[1.05rem] font-bold tracking-[0.16em]">SERVITEC</span>
-        <span className="eyebrow mt-1 text-[0.58rem] opacity-60">Industria metalmecánica</span>
-      </span>
+      <img src={gear.url} alt="" width={256} height={256} loading="lazy" className="size-12" />
+      <span className="font-display text-xl font-bold tracking-[0.16em]">SERVITEC</span>
     </span>
   );
 }

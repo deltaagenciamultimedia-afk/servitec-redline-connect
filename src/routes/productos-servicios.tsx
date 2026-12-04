@@ -28,7 +28,9 @@ function CatalogList({ items }: { items: ReadonlyArray<CatalogItem> }) {
       {items.map((item, index) => (
         <li
           key={item.name}
-          className="grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-5 border-t border-border py-6 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-7"
+          data-reveal
+          data-reveal-delay={(index % 2) * 100}
+          className="group grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-5 border-t border-border py-6 transition-colors hover:border-primary sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-7"
         >
           <img
             src={item.image}
@@ -40,10 +42,10 @@ function CatalogList({ items }: { items: ReadonlyArray<CatalogItem> }) {
           />
           <div className="min-w-0">
             <p className="font-mono text-xs text-primary">{String(index + 1).padStart(2, "0")}</p>
-            <h3 className="mt-2 text-xl font-semibold">{item.name}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              {item.description}
-            </p>
+            <h3 className="mt-2 text-xl font-semibold transition-colors group-hover:text-primary">
+              {item.name}
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
           </div>
         </li>
       ))}
@@ -63,7 +65,10 @@ function ProductosServicios() {
 
       <section id="productos" className="container-site scroll-mt-24 py-20 lg:py-28">
         <Eyebrow>01 · Productos</Eyebrow>
-        <h2 className="mt-6 mb-12 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+        <h2
+          data-reveal
+          className="mt-6 mb-12 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl"
+        >
           Componentes mecanizados a medida.
         </h2>
         <CatalogList items={PRODUCTS} />
@@ -72,7 +77,10 @@ function ProductosServicios() {
       <section id="servicios" className="scroll-mt-24 border-t border-border bg-secondary">
         <div className="container-site py-20 lg:py-28">
           <Eyebrow>02 · Servicios</Eyebrow>
-          <h2 className="mt-6 mb-12 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+          <h2
+            data-reveal
+            className="mt-6 mb-12 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl"
+          >
             Mecanizado, soldadura y mantenimiento industrial.
           </h2>
           <CatalogList items={SERVICES} />

@@ -6,6 +6,7 @@ import taller from "@/assets/taller-cnc.jpg.asset.json";
 import torno from "@/assets/torno.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
+import { AnimatedHeadline, CountUp } from "@/components/site/motion";
 import { Eyebrow } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES } from "@/lib/catalog";
 import { CLIENTS, SITE } from "@/lib/site";
@@ -51,28 +52,36 @@ function Index() {
           fetchPriority="high"
           width={1350}
           height={647}
-          className="absolute inset-0 -z-20 size-full object-cover"
+          className="ken-burns absolute inset-0 -z-20 size-full object-cover"
         />
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-ink/95 via-ink/65 to-ink/10" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-linear-to-t from-ink/90 to-transparent" />
 
         <div className="container-site flex min-h-[min(calc(100svh-4.5rem),54rem)] flex-col justify-end pt-24 pb-10 lg:pb-14">
-          <div className="rise-in max-w-4xl">
-            <Eyebrow tone="dark">Industria metalmecánica · Más de 46 años</Eyebrow>
+          <div className="max-w-4xl">
+            <div className="rise-in">
+              <Eyebrow tone="dark">Industria metalmecánica · Más de 46 años</Eyebrow>
+            </div>
             <h1 className="mt-7 text-[2.6rem] leading-[1.02] font-semibold sm:text-6xl lg:text-[5.25rem]">
-              {SITE.tagline}
+              <AnimatedHeadline text={SITE.tagline} delay={200} />
             </h1>
-            <p className="mt-7 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-              Fabricamos, reparamos y mantenemos componentes mecanizados y estructuras soldadas
-              para la industria en general.
+            <p
+              className="rise-in mt-7 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg"
+              style={{ animationDelay: "850ms" }}
+            >
+              Fabricamos, reparamos y mantenemos componentes mecanizados y estructuras soldadas para
+              la industria en general.
             </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <div
+              className="rise-in mt-9 flex flex-col gap-3 sm:flex-row"
+              style={{ animationDelay: "1000ms" }}
+            >
               <Link
                 to="/contacto"
-                className="inline-flex h-13 items-center justify-center gap-2 bg-primary px-7 text-sm font-medium text-primary-foreground transition-colors hover:bg-brand-deep"
+                className="group inline-flex h-13 items-center justify-center gap-2 bg-primary px-7 text-sm font-medium text-primary-foreground transition-all hover:-translate-y-0.5 hover:bg-brand-deep hover:shadow-xl hover:shadow-primary/30"
               >
                 Solicitar cotización
-                <ArrowUpRight className="size-4" />
+                <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
               <Link
                 to="/productos-servicios"
@@ -83,12 +92,21 @@ function Index() {
             </div>
           </div>
 
-          <dl className="mt-16 grid gap-6 border-t border-ink-border pt-8 sm:grid-cols-3 lg:mt-24">
+          <dl
+            className="rise-in mt-16 grid gap-6 border-t border-ink-border pt-8 sm:grid-cols-3 lg:mt-24"
+            style={{ animationDelay: "1200ms" }}
+          >
             {STATS.map((stat) => (
               <div key={stat.label}>
                 <dt className="sr-only">{stat.label}</dt>
                 <dd className="font-display text-3xl font-semibold tracking-tight lg:text-4xl">
-                  {stat.value}
+                  {stat.value === "46+" ? (
+                    <>
+                      <CountUp to={46} delay={1300} />+
+                    </>
+                  ) : (
+                    stat.value
+                  )}
                 </dd>
                 <p className="mt-1 text-sm text-ink-muted">{stat.label}</p>
               </div>
@@ -98,17 +116,17 @@ function Index() {
       </section>
 
       <section className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:gap-16 lg:py-32">
-        <div className="lg:col-span-7">
+        <div data-reveal className="lg:col-span-7">
           <Eyebrow>Conoce a Servitec</Eyebrow>
           <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
             Más de 46 años ofreciendo soluciones de alta calidad a la industria.
           </h2>
           <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground lg:text-lg">
             <p>
-              SERVITEC LTDA. es una empresa metalmecánica con más de 46 años de experiencia,
-              próxima a cumplir 47 años de trayectoria, reconocida por ofrecer soluciones de alta
-              calidad en la fabricación, reparación y mantenimiento de componentes mecanizados y
-              estructuras soldadas para la industria en general.
+              SERVITEC LTDA. es una empresa metalmecánica con más de 46 años de experiencia, próxima
+              a cumplir 47 años de trayectoria, reconocida por ofrecer soluciones de alta calidad en
+              la fabricación, reparación y mantenimiento de componentes mecanizados y estructuras
+              soldadas para la industria en general.
             </p>
             <p>
               Contamos con un equipo de trabajo altamente calificado y comprometido con la
@@ -118,8 +136,8 @@ function Index() {
             </p>
             <p>
               Nuestra experiencia y compromiso nos permiten brindar soluciones confiables,
-              eficientes y adaptadas a las necesidades de cada cliente, contribuyendo al
-              crecimiento y desarrollo del sector industrial.
+              eficientes y adaptadas a las necesidades de cada cliente, contribuyendo al crecimiento
+              y desarrollo del sector industrial.
             </p>
           </div>
           <Link
@@ -130,10 +148,11 @@ function Index() {
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
-        <div className="lg:col-span-5">
+        <div data-reveal data-reveal-delay={120} className="lg:col-span-5">
           <img
             src={taller.url}
             alt="Taller de mecanizado CNC de Servitec"
+            data-reveal="image"
             loading="lazy"
             width={710}
             height={846}
@@ -144,7 +163,7 @@ function Index() {
 
       <section className="border-y border-border bg-secondary">
         <div className="container-site py-20 lg:py-32">
-          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div data-reveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div>
               <Eyebrow>Productos y servicios</Eyebrow>
               <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
@@ -165,14 +184,19 @@ function Index() {
               { title: "Productos", items: PRODUCTS },
               { title: "Servicios", items: SERVICES },
             ].map((group, groupIndex) => (
-              <div key={group.title} className="bg-background p-8 lg:p-12">
+              <div
+                key={group.title}
+                data-reveal
+                data-reveal-delay={groupIndex * 140}
+                className="bg-background p-8 lg:p-12"
+              >
                 <p className="eyebrow text-muted-foreground">0{groupIndex + 1}</p>
                 <h3 className="mt-3 text-2xl font-semibold lg:text-3xl">{group.title}</h3>
                 <ul className="mt-8">
                   {group.items.map((item) => (
                     <li
                       key={item.name}
-                      className="grid grid-cols-[3.5rem_minmax(0,1fr)] items-center gap-4 border-t border-border py-3.5"
+                      className="group grid grid-cols-[3.5rem_minmax(0,1fr)] items-center gap-4 border-t border-border py-3.5 transition-colors hover:border-primary"
                     >
                       <img
                         src={item.image}
@@ -182,7 +206,9 @@ function Index() {
                         height={56}
                         className="size-14 object-cover"
                       />
-                      <span className="min-w-0 text-base font-medium">{item.name}</span>
+                      <span className="min-w-0 text-base font-medium transition-transform duration-300 group-hover:translate-x-1.5">
+                        {item.name}
+                      </span>
                     </li>
                   ))}
                 </ul>
@@ -194,7 +220,7 @@ function Index() {
 
       <section className="container-site py-20 lg:py-32">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-5">
+          <div data-reveal data-reveal-delay={120} className="lg:col-span-5">
             <Eyebrow>Maquinaria</Eyebrow>
             <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
               Capacidad instalada para piezas de gran formato.
@@ -207,7 +233,7 @@ function Index() {
               {MACHINES.map((machine) => (
                 <li
                   key={machine.name}
-                  className="flex items-baseline justify-between gap-4 border-t border-border py-4 last:border-b"
+                  className="flex items-baseline justify-between gap-4 border-t border-border py-4 transition-colors last:border-b hover:text-primary"
                 >
                   <span className="min-w-0 font-medium">{machine.name}</span>
                   <span className="shrink-0 font-mono text-xs text-muted-foreground">
@@ -224,10 +250,11 @@ function Index() {
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
-          <div className="lg:col-span-7">
+          <div data-reveal className="lg:col-span-7">
             <img
               src={torno.url}
               alt="Torno paralelo CW62100 en el taller de Servitec"
+              data-reveal="image"
               loading="lazy"
               width={1051}
               height={533}
@@ -239,7 +266,7 @@ function Index() {
 
       <section className="bg-ink text-ink-foreground">
         <div className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:items-center lg:gap-16 lg:py-28">
-          <div className="lg:col-span-7">
+          <div data-reveal className="lg:col-span-7">
             <Eyebrow tone="dark">Sistema de gestión integral</Eyebrow>
             <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
               Calidad y seguridad certificadas.
@@ -251,7 +278,7 @@ function Index() {
               45001.
             </p>
           </div>
-          <div className="lg:col-span-5">
+          <div data-reveal data-reveal-delay={120} className="lg:col-span-5">
             <img
               src={certificaciones.url}
               alt="Certificaciones Icontec ISO 9001 e ISO 45001"
@@ -266,14 +293,16 @@ function Index() {
 
       <section className="container-site py-20 lg:py-28">
         <Eyebrow>Clientes</Eyebrow>
-        <h2 className="mt-6 max-w-2xl text-2xl leading-tight font-semibold sm:text-3xl">
+        <h2 data-reveal className="mt-6 max-w-2xl text-2xl leading-tight font-semibold sm:text-3xl">
           Empresas que han confiado en nuestro trabajo.
         </h2>
         <ul className="mt-10 grid grid-cols-2 border-t border-l border-border sm:grid-cols-3 lg:grid-cols-6">
-          {CLIENTS.map((client) => (
+          {CLIENTS.map((client, index) => (
             <li
               key={client}
-              className="flex h-24 items-center justify-center border-r border-b border-border px-3 text-center font-display text-lg font-medium text-muted-foreground"
+              data-reveal
+              data-reveal-delay={index * 50}
+              className="flex h-24 items-center justify-center border-r border-b border-border px-3 text-center font-display text-lg font-medium text-muted-foreground transition-colors duration-300 hover:bg-ink hover:text-ink-foreground"
             >
               {client}
             </li>

@@ -82,7 +82,7 @@ function Contacto() {
       </PageHero>
 
       <section className="container-site grid gap-16 py-20 lg:grid-cols-12 lg:py-28">
-        <div className="lg:col-span-6">
+        <div data-reveal className="lg:col-span-6">
           <ul>
             {channels.map((channel) => (
               <li key={channel.label} className="border-t border-border last:border-b">
@@ -107,7 +107,7 @@ function Contacto() {
           </ul>
         </div>
 
-        <div className="lg:col-span-6">
+        <div data-reveal className="lg:col-span-6">
           <form onSubmit={handleSubmit} className="bg-secondary p-7 sm:p-10">
             <h2 className="text-2xl font-semibold sm:text-3xl">Solicite una cotización</h2>
             <p className="mt-2 text-sm text-muted-foreground">

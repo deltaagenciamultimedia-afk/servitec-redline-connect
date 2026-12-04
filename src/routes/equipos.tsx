@@ -28,9 +28,9 @@ function Equipos() {
     <>
       <PageHero eyebrow="Equipos" title="Maquinaria lista para cada proyecto.">
         <p>
-          El buen funcionamiento de nuestras máquinas, herramientas y dispositivos de medición
-          está respaldado por un programa de mantenimiento basado en las recomendaciones de
-          fabricantes y expertos.
+          El buen funcionamiento de nuestras máquinas, herramientas y dispositivos de medición está
+          respaldado por un programa de mantenimiento basado en las recomendaciones de fabricantes y
+          expertos.
         </p>
       </PageHero>
 
@@ -38,12 +38,16 @@ function Equipos() {
         <img
           src={torno.url}
           alt="Torno paralelo CW62100 en el taller de Servitec"
+          data-reveal="image"
           fetchPriority="high"
           width={1051}
           height={533}
           className="aspect-2/1 w-full object-cover"
         />
-        <p className="mt-8 max-w-3xl text-base leading-relaxed text-muted-foreground lg:text-lg">
+        <p
+          data-reveal
+          className="mt-8 max-w-3xl text-base leading-relaxed text-muted-foreground lg:text-lg"
+        >
           También contamos con un número significativo de dispositivos de medición, como pies de
           rey, micrómetros de exteriores e interiores y comparadores de carátula, en diferentes
           rangos y resoluciones, calibrados por laboratorios acreditados.
@@ -54,6 +58,7 @@ function Equipos() {
         {EQUIPMENT.map((group, groupIndex) => (
           <div
             key={group.title}
+            data-reveal
             className="grid gap-6 border-t border-foreground py-12 lg:grid-cols-12 lg:gap-16"
           >
             <div className="lg:col-span-3">
@@ -66,7 +71,7 @@ function Equipos() {
               {group.items.map((item) => (
                 <li
                   key={`${item.name}-${item.model}`}
-                  className="grid gap-1 border-b border-border py-4 first:pt-0 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] sm:gap-8"
+                  className="grid gap-1 border-b border-border py-4 transition-colors first:pt-0 hover:border-primary sm:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] sm:gap-8"
                 >
                   <div className="min-w-0">
                     <p className="font-medium">{item.name}</p>

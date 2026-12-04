@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 
 import { NAV, SITE, SOCIALS, whatsappUrl, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/site";
 import { SocialIcon, WhatsAppIcon } from "./icons";
+import { LogoOnDark } from "./Logo";
 
 export function SiteFooter() {
   return (
@@ -13,7 +14,7 @@ export function SiteFooter() {
 
         <div className="mt-16 grid gap-12 border-t border-ink-border pt-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <p className="font-display text-lg font-bold tracking-[0.16em]">SERVITEC</p>
+            <LogoOnDark />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-muted">
               Más de 46 años fabricando, reparando y manteniendo componentes mecanizados y
               estructuras soldadas para la industria.

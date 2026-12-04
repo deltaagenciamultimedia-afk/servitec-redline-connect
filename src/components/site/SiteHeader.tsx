@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Menu } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { NAV, SITE } from "@/lib/site";
@@ -8,10 +8,43 @@ import { Logo } from "./Logo";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const progress = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+      if (progress.current) progress.current.style.transform = `scaleX(${ratio})`;
+      setScrolled(window.scrollY > 12);
+    };
+    const onScroll = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur-md">
-      <div className="container-site flex h-18 items-center justify-between gap-6">
+    <header
+      className={`sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur-md transition-shadow duration-300 ${scrolled ? "shadow-[0_10px_30px_-18px] shadow-ink/40" : ""}`}
+    >
+      <div
+        ref={progress}
+        aria-hidden="true"
+        className="absolute inset-x-0 -bottom-px h-0.5 origin-left scale-x-0 bg-primary"
+      />
+      <div
+        className={`container-site flex items-center justify-between gap-6 transition-[height] duration-300 ${scrolled ? "h-15" : "h-18"}`}
+      >
         <Link to="/" aria-label="Servitec, ir al inicio" className="shrink-0">
           <Logo />
         </Link>
@@ -36,7 +69,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <Link
             to="/contacto"
-            className="hidden h-10 items-center bg-primary px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-brand-deep sm:inline-flex"
+            className="hidden h-10 items-center bg-primary px-5 text-sm font-medium text-primary-foreground transition-all hover:-translate-y-0.5 hover:bg-brand-deep hover:shadow-lg hover:shadow-primary/25 sm:inline-flex"
           >
             Solicitar cotización
           </Link>
