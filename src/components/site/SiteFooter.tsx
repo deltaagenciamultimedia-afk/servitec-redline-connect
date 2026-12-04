@@ -6,7 +6,7 @@ import { LogoOnDark } from "./Logo";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-ink text-ink-foreground">
+    <footer className="ink-glow text-ink-foreground">
       <div className="container-site py-16 lg:py-24">
         <p className="max-w-4xl font-display text-3xl leading-[1.1] font-medium tracking-tight sm:text-4xl lg:text-5xl">
           {SITE.tagline}
@@ -61,7 +61,7 @@ export function SiteFooter() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="WhatsApp"
-                className="inline-flex size-11 items-center justify-center border border-ink-border transition-colors hover:bg-ink-foreground hover:text-ink"
+                className="inline-flex size-11 items-center justify-center rounded-full border border-ink-border bg-ink-foreground/6 transition-colors hover:bg-ink-foreground hover:text-ink"
               >
                 <WhatsAppIcon className="size-4.5" />
               </a>
@@ -72,7 +72,7 @@ export function SiteFooter() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={social.label}
-                  className="inline-flex size-11 items-center justify-center border border-ink-border transition-colors hover:bg-ink-foreground hover:text-ink"
+                  className="inline-flex size-11 items-center justify-center rounded-full border border-ink-border bg-ink-foreground/6 transition-colors hover:bg-ink-foreground hover:text-ink"
                 >
                   <SocialIcon id={social.id} className="size-4.5" />
                 </a>
@@ -81,7 +81,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-2 text-xs text-ink-muted sm:flex-row sm:justify-between">
+        <div className="mt-14 flex flex-col gap-2 border-t border-ink-border pt-8 text-xs text-ink-muted sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} SERVITEC LTDA. Todos los derechos reservados.</p>
           <p>Certificados ISO 9001 e ISO 45001</p>
         </div>

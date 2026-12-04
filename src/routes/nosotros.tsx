@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Eye, Target } from "lucide-react";
 
 import fachada from "@/assets/fachada.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
-import { Eyebrow, PageHero } from "@/components/site/PageHero";
+import { DarkPanel, Eyebrow, PageHero } from "@/components/site/PageHero";
 
 const TITLE = "Nosotros — SERVITEC LTDA.";
 const DESCRIPTION =
@@ -36,34 +37,36 @@ const POLICY = [
 function Nosotros() {
   return (
     <>
-      <PageHero eyebrow="Nosotros" title="Conoce a Servitec">
+      <PageHero
+        eyebrow="Nosotros"
+        title="Conoce a Servitec"
+        image={{
+          src: fachada.url,
+          alt: "Fachada de la sede de Servitec",
+          width: 1067,
+          height: 551,
+        }}
+      >
         <p>
           Una empresa metalmecánica con más de 46 años de experiencia, próxima a cumplir 47 años de
           trayectoria.
         </p>
       </PageHero>
 
-      <section className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
+      <section className="container-site grid gap-10 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
         <div data-reveal className="lg:col-span-6">
-          <img
-            src={fachada.url}
-            alt="Fachada de la sede de Servitec"
-            fetchPriority="high"
-            width={1067}
-            height={551}
-            className="aspect-4/3 w-full object-cover"
-          />
-        </div>
-        <div
-          data-reveal
-          data-reveal-delay={120}
-          className="space-y-5 text-base leading-relaxed text-muted-foreground lg:col-span-6 lg:text-lg"
-        >
-          <p className="text-foreground">
+          <Eyebrow>Quiénes somos</Eyebrow>
+          <p className="mt-6 font-display text-2xl leading-snug font-medium tracking-tight sm:text-3xl">
             SERVITEC LTDA. es reconocida por ofrecer soluciones de alta calidad en la fabricación,
             reparación y mantenimiento de componentes mecanizados y estructuras soldadas para la
             industria en general.
           </p>
+        </div>
+        <div
+          data-reveal
+          data-reveal-delay={120}
+          className="space-y-5 text-base leading-relaxed text-muted-foreground lg:col-span-6 lg:pt-14 lg:text-lg"
+        >
           <p>
             Contamos con un equipo de trabajo altamente calificado y comprometido con la excelencia,
             que desarrolla cada proyecto bajo principios de responsabilidad, transparencia,
@@ -77,11 +80,14 @@ function Nosotros() {
         </div>
       </section>
 
-      <section className="border-y border-border bg-secondary">
-        <div className="container-site grid gap-px bg-border py-0 lg:grid-cols-2">
-          <article data-reveal className="bg-secondary py-16 lg:py-24 lg:pr-16">
-            <Eyebrow>Misión</Eyebrow>
-            <p className="mt-6 text-lg leading-relaxed lg:text-xl">
+      <section className="bg-secondary">
+        <div className="container-site grid gap-6 py-20 lg:grid-cols-2 lg:py-28">
+          <article data-reveal className="surface p-7 sm:p-10">
+            <span className="inline-flex size-12 items-center justify-center rounded-2xl bg-primary/8 text-primary">
+              <Target className="size-5" />
+            </span>
+            <h2 className="mt-6 text-2xl font-semibold lg:text-3xl">Misión</h2>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground lg:text-lg">
               En SERVITEC LTDA. trabajamos para impulsar el desarrollo de la industria mediante la
               fabricación, reparación y mantenimiento de componentes mecanizados y estructuras
               soldadas, ofreciendo soluciones confiables, seguras y de alta calidad. Contamos con un
@@ -92,13 +98,12 @@ function Nosotros() {
               organización.
             </p>
           </article>
-          <article
-            data-reveal
-            data-reveal-delay={140}
-            className="bg-secondary py-16 lg:py-24 lg:pl-16"
-          >
-            <Eyebrow>Visión</Eyebrow>
-            <p className="mt-6 text-lg leading-relaxed lg:text-xl">
+          <article data-reveal data-reveal-delay={140} className="surface p-7 sm:p-10">
+            <span className="inline-flex size-12 items-center justify-center rounded-2xl bg-primary/8 text-primary">
+              <Eye className="size-5" />
+            </span>
+            <h2 className="mt-6 text-2xl font-semibold lg:text-3xl">Visión</h2>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground lg:text-lg">
               Ser reconocidos como el aliado estratégico y proveedor de confianza en servicios
               metalmecánicos, destacándonos por la excelencia en la atención, la calidad de nuestros
               procesos, el cumplimiento de nuestros compromisos y la innovación constante. Buscamos
@@ -109,68 +114,70 @@ function Nosotros() {
         </div>
       </section>
 
-      <section className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:items-center lg:gap-16 lg:py-28">
-        <div data-reveal className="lg:col-span-7">
-          <Eyebrow>Certificaciones</Eyebrow>
-          <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
-            Un sistema de gestión certificado desde 2005.
-          </h2>
-          <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground lg:text-lg">
-            <p>
-              En la búsqueda constante de la mejora de nuestros procesos y la satisfacción de los
-              clientes, desde el año 2005 contamos con un sistema de gestión de la calidad
-              certificado bajo la norma ISO 9001.
-            </p>
-            <p>
-              Nos ocupamos de mantener y fortalecer las competencias de nuestro talento humano, y
-              velamos por su protección, seguridad, salud y el bienestar de sus familias. Como forma
-              de reafirmar ese compromiso, nuestro Sistema de Gestión de Seguridad y Salud en el
-              Trabajo está certificado bajo la norma ISO 45001.
-            </p>
+      <section className="container-site pt-20 lg:pt-28">
+        <DarkPanel>
+          <div className="grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
+            <div data-reveal className="lg:col-span-7">
+              <Eyebrow tone="dark">Certificaciones</Eyebrow>
+              <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+                Un sistema de gestión certificado desde 2005.
+              </h2>
+              <div className="mt-6 space-y-5 text-base leading-relaxed text-ink-muted lg:text-lg">
+                <p>
+                  En la búsqueda constante de la mejora de nuestros procesos y la satisfacción de
+                  los clientes, desde el año 2005 contamos con un sistema de gestión de la calidad
+                  certificado bajo la norma ISO 9001.
+                </p>
+                <p>
+                  Nos ocupamos de mantener y fortalecer las competencias de nuestro talento humano,
+                  y velamos por su protección, seguridad, salud y el bienestar de sus familias. Como
+                  forma de reafirmar ese compromiso, nuestro Sistema de Gestión de Seguridad y Salud
+                  en el Trabajo está certificado bajo la norma ISO 45001.
+                </p>
+              </div>
+            </div>
+            <div data-reveal data-reveal-delay={120} className="lg:col-span-5">
+              <div className="surface max-w-xs p-6 lg:ml-auto">
+                <img
+                  src={certificaciones.url}
+                  alt="Certificaciones Icontec ISO 9001 e ISO 45001"
+                  loading="lazy"
+                  width={300}
+                  height={273}
+                  className="w-full"
+                />
+              </div>
+            </div>
           </div>
-        </div>
-        <div data-reveal data-reveal-delay={120} className="lg:col-span-5">
-          <img
-            src={certificaciones.url}
-            alt="Certificaciones Icontec ISO 9001 e ISO 45001"
-            loading="lazy"
-            width={300}
-            height={273}
-            className="w-full max-w-xs lg:ml-auto"
-          />
-        </div>
+        </DarkPanel>
       </section>
 
-      <section className="border-t border-border">
-        <div className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
-          <div data-reveal data-reveal-delay={120} className="lg:col-span-5">
-            <Eyebrow>Política de gestión integral</Eyebrow>
-            <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl">
-              Calidad para el cliente, seguridad para nuestra gente.
-            </h2>
-            <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              Es compromiso de SERVITEC la fabricación y reparación de productos metalmecánicos de
-              calidad que cumplan y satisfagan los requisitos de nuestros clientes. La seguridad, la
-              salud y la protección de nuestros colaboradores y partes interesadas son prioridad en
-              el desarrollo de nuestras actividades.
-            </p>
-          </div>
-          <ol className="lg:col-span-7">
-            {POLICY.map((item, index) => (
-              <li
-                key={item}
-                data-reveal
-                data-reveal-delay={index * 60}
-                className="grid grid-cols-[2.5rem_minmax(0,1fr)] gap-4 border-t border-border py-5 last:border-b"
-              >
-                <span className="font-mono text-xs text-primary">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="leading-relaxed">{item}</span>
-              </li>
-            ))}
-          </ol>
+      <section className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
+        <div data-reveal className="lg:sticky lg:top-28 lg:col-span-5 lg:self-start">
+          <Eyebrow>Política de gestión integral</Eyebrow>
+          <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl">
+            Calidad para el cliente, seguridad para nuestra gente.
+          </h2>
+          <p className="mt-6 text-base leading-relaxed text-muted-foreground">
+            Es compromiso de SERVITEC la fabricación y reparación de productos metalmecánicos de
+            calidad que cumplan y satisfagan los requisitos de nuestros clientes. La seguridad, la
+            salud y la protección de nuestros colaboradores y partes interesadas son prioridad en el
+            desarrollo de nuestras actividades.
+          </p>
         </div>
+        <ol className="space-y-3 lg:col-span-7">
+          {POLICY.map((item, index) => (
+            <li
+              key={item}
+              data-reveal
+              data-reveal-delay={index * 60}
+              className="surface grid grid-cols-[2.25rem_minmax(0,1fr)] items-start gap-4 rounded-2xl p-5"
+            >
+              <span className="index-badge">{String(index + 1).padStart(2, "0")}</span>
+              <span className="pt-1.5 leading-relaxed">{item}</span>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <ClosingCta />

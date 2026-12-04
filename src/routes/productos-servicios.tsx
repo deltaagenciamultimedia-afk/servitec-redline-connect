@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import taller from "@/assets/taller-cnc.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { Eyebrow, PageHero } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES, type CatalogItem } from "@/lib/catalog";
@@ -24,28 +25,29 @@ export const Route = createFileRoute("/productos-servicios")({
 
 function CatalogList({ items }: { items: ReadonlyArray<CatalogItem> }) {
   return (
-    <ul className="grid gap-x-12 md:grid-cols-2">
+    <ul className="grid gap-5 md:grid-cols-2">
       {items.map((item, index) => (
-        <li
-          key={item.name}
-          data-reveal
-          data-reveal-delay={(index % 2) * 100}
-          className="group grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-5 border-t border-border py-6 transition-colors hover:border-primary sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-7"
-        >
-          <img
-            src={item.image}
-            alt={item.name}
-            loading={index < 2 ? "eager" : "lazy"}
-            width={128}
-            height={128}
-            className="aspect-square w-full object-cover"
-          />
-          <div className="min-w-0">
-            <p className="font-mono text-xs text-primary">{String(index + 1).padStart(2, "0")}</p>
-            <h3 className="mt-2 text-xl font-semibold transition-colors group-hover:text-primary">
-              {item.name}
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
+        <li key={item.name} data-reveal data-reveal-delay={(index % 2) * 100} className="flex">
+          <div className="surface lift group grid w-full grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-5 p-5 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-6 sm:p-6">
+            <img
+              src={item.image}
+              alt={item.name}
+              loading={index < 2 ? "eager" : "lazy"}
+              width={120}
+              height={120}
+              className="aspect-square w-full rounded-2xl object-cover"
+            />
+            <div className="min-w-0">
+              <p className="text-xs font-semibold text-primary">
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <h3 className="mt-1.5 text-xl font-semibold transition-colors group-hover:text-primary">
+                {item.name}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {item.description}
+              </p>
+            </div>
           </div>
         </li>
       ))}
@@ -56,7 +58,16 @@ function CatalogList({ items }: { items: ReadonlyArray<CatalogItem> }) {
 function ProductosServicios() {
   return (
     <>
-      <PageHero eyebrow="Productos y servicios" title="Del plano a la pieza terminada.">
+      <PageHero
+        eyebrow="Productos y servicios"
+        title="Del plano a la pieza terminada."
+        image={{
+          src: taller.url,
+          alt: "Taller de mecanizado CNC de Servitec",
+          width: 710,
+          height: 846,
+        }}
+      >
         <p>
           Fabricamos y reparamos partes de maquinaria en acero, fundición nodular y gris, bronce y
           aluminio, y prestamos servicios de mecanizado, soldadura y montaje.
@@ -64,30 +75,30 @@ function ProductosServicios() {
       </PageHero>
 
       <section id="productos" className="container-site scroll-mt-24 py-20 lg:py-28">
-        <Eyebrow>01 · Productos</Eyebrow>
-        <h2
-          data-reveal
-          className="mt-6 mb-12 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl"
-        >
-          Componentes mecanizados a medida.
-        </h2>
+        <div data-reveal className="mb-12">
+          <Eyebrow>01 · Productos</Eyebrow>
+          <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+            Componentes mecanizados a medida.
+          </h2>
+        </div>
         <CatalogList items={PRODUCTS} />
       </section>
 
-      <section id="servicios" className="scroll-mt-24 border-t border-border bg-secondary">
+      <section id="servicios" className="scroll-mt-24 bg-secondary">
         <div className="container-site py-20 lg:py-28">
-          <Eyebrow>02 · Servicios</Eyebrow>
-          <h2
-            data-reveal
-            className="mt-6 mb-12 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl"
-          >
-            Mecanizado, soldadura y mantenimiento industrial.
-          </h2>
+          <div data-reveal className="mb-12">
+            <Eyebrow>02 · Servicios</Eyebrow>
+            <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+              Mecanizado, soldadura y mantenimiento industrial.
+            </h2>
+          </div>
           <CatalogList items={SERVICES} />
         </div>
       </section>
 
-      <ClosingCta />
+      <div className="pt-20 lg:pt-28">
+        <ClosingCta />
+      </div>
     </>
   );
 }

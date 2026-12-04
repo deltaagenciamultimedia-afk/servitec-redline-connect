@@ -81,17 +81,17 @@ function Contacto() {
         </p>
       </PageHero>
 
-      <section className="container-site grid gap-16 py-20 lg:grid-cols-12 lg:py-28">
+      <section className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
         <div data-reveal className="lg:col-span-6">
-          <ul>
+          <ul className="space-y-3">
             {channels.map((channel) => (
-              <li key={channel.label} className="border-t border-border last:border-b">
+              <li key={channel.label}>
                 <a
                   href={channel.href}
                   {...(channel.external ? { target: "_blank", rel: "noreferrer" } : {})}
-                  className="group grid grid-cols-[2.75rem_minmax(0,1fr)_auto] items-center gap-4 py-6"
+                  className="surface lift group grid grid-cols-[3rem_minmax(0,1fr)_auto] items-center gap-4 p-5"
                 >
-                  <span className="inline-flex size-11 items-center justify-center border border-border text-primary transition-colors group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground">
+                  <span className="inline-flex size-12 items-center justify-center rounded-2xl bg-primary/8 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                     {channel.icon}
                   </span>
                   <span className="min-w-0">
@@ -108,7 +108,7 @@ function Contacto() {
         </div>
 
         <div data-reveal className="lg:col-span-6">
-          <form onSubmit={handleSubmit} className="bg-secondary p-7 sm:p-10">
+          <form onSubmit={handleSubmit} className="surface p-7 shadow-lift sm:p-10">
             <h2 className="text-2xl font-semibold sm:text-3xl">Solicite una cotización</h2>
             <p className="mt-2 text-sm text-muted-foreground">
               Al enviar, se abrirá WhatsApp con su mensaje listo para Servitec.
@@ -122,7 +122,7 @@ function Contacto() {
                   maxLength={80}
                   value={name}
                   onChange={(event) => setName(event.target.value)}
-                  className="h-12 bg-background"
+                  className="h-12 rounded-xl bg-background"
                 />
               </div>
               <div className="space-y-2">
@@ -132,7 +132,7 @@ function Contacto() {
                   maxLength={80}
                   value={company}
                   onChange={(event) => setCompany(event.target.value)}
-                  className="h-12 bg-background"
+                  className="h-12 rounded-xl bg-background"
                 />
               </div>
               <div className="space-y-2">
@@ -144,14 +144,11 @@ function Contacto() {
                   maxLength={800}
                   value={message}
                   onChange={(event) => setMessage(event.target.value)}
-                  className="bg-background"
+                  className="rounded-xl bg-background"
                 />
               </div>
             </div>
-            <button
-              type="submit"
-              className="mt-8 inline-flex h-13 w-full items-center justify-center gap-2 bg-primary px-7 text-sm font-medium text-primary-foreground transition-colors hover:bg-brand-deep"
-            >
+            <button type="submit" className="btn btn-primary mt-8 w-full">
               <WhatsAppIcon className="size-4" />
               Enviar por WhatsApp
             </button>

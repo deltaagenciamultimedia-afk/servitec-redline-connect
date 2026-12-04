@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Ruler } from "lucide-react";
 
 import torno from "@/assets/torno.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
@@ -26,7 +27,16 @@ export const Route = createFileRoute("/equipos")({
 function Equipos() {
   return (
     <>
-      <PageHero eyebrow="Equipos" title="Maquinaria lista para cada proyecto.">
+      <PageHero
+        eyebrow="Equipos"
+        title="Maquinaria lista para cada proyecto."
+        image={{
+          src: torno.url,
+          alt: "Torno paralelo CW62100 en el taller de Servitec",
+          width: 1051,
+          height: 533,
+        }}
+      >
         <p>
           El buen funcionamiento de nuestras máquinas, herramientas y dispositivos de medición está
           respaldado por un programa de mantenimiento basado en las recomendaciones de fabricantes y
@@ -34,48 +44,40 @@ function Equipos() {
         </p>
       </PageHero>
 
-      <section className="container-site py-16 lg:py-24">
-        <img
-          src={torno.url}
-          alt="Torno paralelo CW62100 en el taller de Servitec"
-          data-reveal="image"
-          fetchPriority="high"
-          width={1051}
-          height={533}
-          className="aspect-2/1 w-full object-cover"
-        />
-        <p
+      <section className="container-site space-y-6 py-20 lg:py-28">
+        <div
           data-reveal
-          className="mt-8 max-w-3xl text-base leading-relaxed text-muted-foreground lg:text-lg"
+          className="surface grid grid-cols-[3rem_minmax(0,1fr)] items-start gap-5 p-6 sm:p-8"
         >
-          También contamos con un número significativo de dispositivos de medición, como pies de
-          rey, micrómetros de exteriores e interiores y comparadores de carátula, en diferentes
-          rangos y resoluciones, calibrados por laboratorios acreditados.
-        </p>
-      </section>
+          <span className="inline-flex size-12 items-center justify-center rounded-2xl bg-primary/8 text-primary">
+            <Ruler className="size-5" />
+          </span>
+          <p className="max-w-3xl text-base leading-relaxed text-muted-foreground lg:text-lg">
+            También contamos con un número significativo de dispositivos de medición, como pies de
+            rey, micrómetros de exteriores e interiores y comparadores de carátula, en diferentes
+            rangos y resoluciones, calibrados por laboratorios acreditados.
+          </p>
+        </div>
 
-      <section className="container-site pb-20 lg:pb-28">
         {EQUIPMENT.map((group, groupIndex) => (
           <div
             key={group.title}
             data-reveal
-            className="grid gap-6 border-t border-foreground py-12 lg:grid-cols-12 lg:gap-16"
+            className="surface grid gap-6 p-6 sm:p-8 lg:grid-cols-12 lg:gap-12 lg:p-10"
           >
-            <div className="lg:col-span-3">
-              <p className="font-mono text-xs text-primary">
-                {String(groupIndex + 1).padStart(2, "0")}
-              </p>
-              <h2 className="mt-2 text-2xl font-semibold lg:text-3xl">{group.title}</h2>
+            <div className="flex items-center gap-4 lg:col-span-3 lg:flex-col lg:items-start">
+              <span className="index-badge">{String(groupIndex + 1).padStart(2, "0")}</span>
+              <h2 className="text-2xl font-semibold lg:text-3xl">{group.title}</h2>
             </div>
-            <ul className="lg:col-span-9">
+            <ul className="divide-y divide-border/70 lg:col-span-9">
               {group.items.map((item) => (
                 <li
                   key={`${item.name}-${item.model}`}
-                  className="grid gap-1 border-b border-border py-4 transition-colors first:pt-0 hover:border-primary sm:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] sm:gap-8"
+                  className="grid gap-1 py-4 first:pt-0 last:pb-0 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] sm:gap-8"
                 >
                   <div className="min-w-0">
                     <p className="font-medium">{item.name}</p>
-                    <p className="font-mono text-xs text-muted-foreground">{item.model}</p>
+                    <p className="mt-0.5 text-xs text-muted-foreground">{item.model}</p>
                   </div>
                   <p className="min-w-0 text-sm leading-relaxed text-muted-foreground">
                     {item.specs}
