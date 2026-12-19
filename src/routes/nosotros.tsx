@@ -1,14 +1,15 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Eye, Target } from "lucide-react";
 
-import fachada from "@/assets/fachada.jpg.asset.json";
+import fachada from "@/assets/fachada-sede.jpg.asset.json";
+import equipo from "@/assets/equipo-servitec.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { DarkPanel, Eyebrow, PageHero } from "@/components/site/PageHero";
 
 const TITLE = "Nosotros — SERVITEC LTDA.";
 const DESCRIPTION =
-  "Conozca a Servitec: más de 46 años de trayectoria, misión, visión, certificaciones ISO 9001 e ISO 45001 y política de gestión integral.";
+  "Conozca a Servitec: más de 47 años de trayectoria, misión, visión, certificaciones ISO 9001 e ISO 45001 y política de gestión integral.";
 
 export const Route = createFileRoute("/nosotros")({
   head: () => ({
@@ -39,23 +40,20 @@ function Nosotros() {
     <>
       <PageHero
         eyebrow="Nosotros"
-        title="Conoce a Servitec"
+        title="Conoce quiénes somos."
         image={{
           src: fachada.url,
           alt: "Fachada de la sede de Servitec",
-          width: 1067,
-          height: 551,
+          width: 1280,
+          height: 731,
         }}
       >
-        <p>
-          Una empresa metalmecánica con más de 46 años de experiencia, próxima a cumplir 47 años de
-          trayectoria.
-        </p>
+        <p>Una empresa metalmecánica con más de 47 años de experiencia.</p>
       </PageHero>
 
       <section className="container-site grid gap-10 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
         <div data-reveal className="lg:col-span-6">
-          <Eyebrow>Quiénes somos</Eyebrow>
+          <Eyebrow>Conoce a Servitec</Eyebrow>
           <p className="mt-6 font-display text-2xl leading-snug font-medium tracking-tight sm:text-3xl">
             SERVITEC LTDA. es reconocida por ofrecer soluciones de alta calidad en la fabricación,
             reparación y mantenimiento de componentes mecanizados y estructuras soldadas para la
@@ -80,6 +78,21 @@ function Nosotros() {
         </div>
       </section>
 
+      <section className="container-site pb-20 lg:pb-28">
+        <figure data-reveal className="media mx-auto max-w-3xl">
+          <img
+            src={equipo.url}
+            alt="Equipo de trabajo de Servitec en el taller"
+            data-reveal="image"
+            loading="lazy"
+            width={648}
+            height={450}
+            className="aspect-3/2 w-full object-cover"
+          />
+        </figure>
+        <p className="mt-5 text-center text-sm text-muted-foreground">Equipo Servitec</p>
+      </section>
+
       <section className="bg-secondary">
         <div className="container-site grid gap-6 py-20 lg:grid-cols-2 lg:py-28">
           <article data-reveal className="surface p-7 sm:p-10">
@@ -88,14 +101,11 @@ function Nosotros() {
             </span>
             <h2 className="mt-6 text-2xl font-semibold lg:text-3xl">Misión</h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground lg:text-lg">
-              En SERVITEC LTDA. trabajamos para impulsar el desarrollo de la industria mediante la
-              fabricación, reparación y mantenimiento de componentes mecanizados y estructuras
-              soldadas, ofreciendo soluciones confiables, seguras y de alta calidad. Contamos con un
-              equipo humano altamente calificado, tecnología adecuada y un Sistema de Gestión
-              Integral que nos permite satisfacer las necesidades de nuestros clientes, generar
-              valor para nuestros colaboradores, fortalecer las relaciones con proveedores y
-              contribuir al bienestar de la comunidad y al crecimiento sostenible de la
-              organización.
+              En SERVITEC LTDA. contribuimos al desarrollo de la industria ofreciendo soluciones de
+              fabricación y recuperación de componentes mecanizados y soldados. Nos respaldamos en
+              un equipo humano competente, tecnologías adecuadas y un Sistema de Gestión Integral
+              que garantiza la calidad de nuestros servicios, promueve la mejora continua y genera
+              valor para nuestros clientes, proveedores y accionistas.
             </p>
           </article>
           <article data-reveal data-reveal-delay={140} className="surface p-7 sm:p-10">
@@ -104,11 +114,9 @@ function Nosotros() {
             </span>
             <h2 className="mt-6 text-2xl font-semibold lg:text-3xl">Visión</h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground lg:text-lg">
-              Ser reconocidos como el aliado estratégico y proveedor de confianza en servicios
-              metalmecánicos, destacándonos por la excelencia en la atención, la calidad de nuestros
-              procesos, el cumplimiento de nuestros compromisos y la innovación constante. Buscamos
-              generar valor para nuestros clientes, garantizando un crecimiento rentable, sostenible
-              y orientado al desarrollo continuo de la industria.
+              Consolidarnos para el año 2030 como el proveedor de confianza de servicios
+              metalmecánicos de nuestros clientes, por la excelente atención, calidad, cumplimiento
+              e innovación en el servicio, garantizando un crecimiento rentable y sostenible.
             </p>
           </article>
         </div>

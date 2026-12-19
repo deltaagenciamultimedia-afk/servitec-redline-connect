@@ -2,18 +2,18 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 import hero from "@/assets/hero.jpg.asset.json";
-import taller from "@/assets/taller-cnc.jpg.asset.json";
+import operario from "@/assets/operario-cnc.jpg.asset.json";
 import torno from "@/assets/torno.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { AnimatedHeadline, CountUp } from "@/components/site/motion";
 import { DarkPanel, Eyebrow } from "@/components/site/PageHero";
-import { PRODUCTS, SERVICES } from "@/lib/catalog";
+import { SERVICE_GROUPS } from "@/lib/catalog";
 import { CLIENTS, SITE } from "@/lib/site";
 
-const TITLE = "SERVITEC LTDA. — Ingeniería, precisión y compromiso";
+const TITLE = "SERVITEC LTDA. — Soluciones metalmecánicas confiables";
 const DESCRIPTION =
-  "Empresa metalmecánica con más de 46 años de experiencia en fabricación, reparación y mantenimiento de componentes mecanizados y estructuras soldadas.";
+  "Empresa metalmecánica con más de 47 años de experiencia en fabricación, reparación y mantenimiento de componentes mecanizados y estructuras soldadas.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
 });
 
 const STATS = [
-  { value: "46+", label: "Años de experiencia" },
+  { value: "47+", label: "Años de experiencia" },
   { value: "ISO 9001", label: "Calidad certificada desde 2005" },
   { value: "ISO 45001", label: "Seguridad y salud en el trabajo" },
 ] as const;
@@ -60,7 +60,7 @@ function Index() {
         <div className="container-site flex min-h-[min(calc(100svh-4.5rem),54rem)] flex-col justify-end pt-24 pb-10 lg:pb-14">
           <div className="max-w-4xl">
             <div className="rise-in">
-              <Eyebrow tone="dark">Industria metalmecánica · Más de 46 años</Eyebrow>
+              <Eyebrow tone="dark">Industria metalmecánica · Más de 47 años</Eyebrow>
             </div>
             <h1 className="mt-7 text-[2.6rem] leading-[1.02] font-semibold sm:text-6xl lg:text-[5.25rem]">
               <AnimatedHeadline text={SITE.tagline} delay={200} />
@@ -81,7 +81,7 @@ function Index() {
                 <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
               <Link to="/productos-servicios" className="btn btn-glass">
-                Productos y servicios
+                Nuestros servicios
               </Link>
             </div>
           </div>
@@ -97,9 +97,9 @@ function Index() {
               >
                 <dt className="sr-only">{stat.label}</dt>
                 <dd className="font-display text-3xl font-semibold tracking-tight lg:text-4xl">
-                  {stat.value === "46+" ? (
+                  {stat.value === "47+" ? (
                     <>
-                      <CountUp to={46} delay={1300} />+
+                      <CountUp to={47} delay={1300} />+
                     </>
                   ) : (
                     stat.value
@@ -116,14 +116,14 @@ function Index() {
         <div data-reveal className="lg:col-span-7">
           <Eyebrow>Conoce a Servitec</Eyebrow>
           <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
-            Más de 46 años ofreciendo soluciones de alta calidad a la industria.
+            Más de 47 años ofreciendo soluciones de alta calidad a la industria.
           </h2>
           <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground lg:text-lg">
             <p>
-              SERVITEC LTDA. es una empresa metalmecánica con más de 46 años de experiencia, próxima
-              a cumplir 47 años de trayectoria, reconocida por ofrecer soluciones de alta calidad en
-              la fabricación, reparación y mantenimiento de componentes mecanizados y estructuras
-              soldadas para la industria en general.
+              SERVITEC LTDA. es una empresa metalmecánica con más de 47 años de trayectoria,
+              reconocida por ofrecer soluciones de alta calidad en la fabricación, reparación y
+              mantenimiento de componentes mecanizados y estructuras soldadas para la industria en
+              general.
             </p>
             <p>
               Contamos con un equipo de trabajo altamente calificado y comprometido con la
@@ -145,18 +145,18 @@ function Index() {
         <div data-reveal data-reveal-delay={120} className="relative lg:col-span-5">
           <div className="media">
             <img
-              src={taller.url}
-              alt="Taller de mecanizado CNC de Servitec"
+              src={operario.url}
+              alt="Operario de Servitec trabajando en un torno CNC"
               data-reveal="image"
               loading="lazy"
-              width={710}
-              height={846}
-              className="aspect-4/5 w-full object-cover"
+              width={431}
+              height={366}
+              className="aspect-square w-full object-cover"
             />
           </div>
           <div className="surface absolute -bottom-6 left-5 flex items-center gap-4 px-6 py-4 shadow-lift lg:-left-8">
             <span className="font-display text-4xl font-semibold tracking-tight text-primary">
-              46+
+              47+
             </span>
             <span className="text-sm leading-snug text-muted-foreground">
               años de
@@ -171,7 +171,7 @@ function Index() {
         <div className="container-site py-20 lg:py-32">
           <div data-reveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div>
-              <Eyebrow>Productos y servicios</Eyebrow>
+              <Eyebrow>Nuestros servicios</Eyebrow>
               <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
                 Del plano a la pieza terminada.
               </h2>
@@ -183,19 +183,16 @@ function Index() {
           </div>
 
           <div className="mt-14 grid gap-6 lg:grid-cols-2">
-            {[
-              { title: "Productos", items: PRODUCTS },
-              { title: "Servicios", items: SERVICES },
-            ].map((group, groupIndex) => (
+            {SERVICE_GROUPS.map((group, groupIndex) => (
               <div
-                key={group.title}
+                key={group.id}
                 data-reveal
                 data-reveal-delay={groupIndex * 140}
                 className="surface p-6 sm:p-8 lg:p-10"
               >
                 <div className="flex items-center gap-4">
                   <span className="index-badge">0{groupIndex + 1}</span>
-                  <h3 className="text-2xl font-semibold lg:text-3xl">{group.title}</h3>
+                  <h3 className="text-2xl font-semibold lg:text-3xl">{group.label}</h3>
                 </div>
                 <ul className="mt-6 space-y-1">
                   {group.items.map((item) => (

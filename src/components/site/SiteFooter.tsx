@@ -16,7 +16,7 @@ export function SiteFooter() {
           <div>
             <LogoOnDark />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-muted">
-              Más de 46 años fabricando, reparando y manteniendo componentes mecanizados y
+              Más de 47 años fabricando, reparando y manteniendo componentes mecanizados y
               estructuras soldadas para la industria.
             </p>
           </div>
@@ -54,7 +54,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <p className="eyebrow text-ink-muted">Síganos</p>
+            <p className="eyebrow text-ink-muted">Síguenos</p>
             <div className="mt-4 flex gap-2">
               <a
                 href={whatsappUrl(DEFAULT_WHATSAPP_MESSAGE)}

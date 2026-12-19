@@ -65,7 +65,7 @@ function Contacto() {
     },
     ...SOCIALS.map((social) => ({
       label: social.label,
-      value: "@servi_tecoficial",
+      value: social.handle,
       href: social.href,
       external: true,
       icon: <SocialIcon id={social.id} className="size-5" />,

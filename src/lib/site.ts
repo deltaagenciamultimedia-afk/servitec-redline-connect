@@ -1,6 +1,6 @@
 export const SITE = {
   name: "SERVITEC LTDA.",
-  tagline: "Ingeniería, precisión y compromiso al servicio de sus proyectos.",
+  tagline: "Soluciones metalmecánicas confiables para cada proyecto.",
   closing:
     "Soluciones a medida para la industria. No solo fabricamos piezas, construimos confianza.",
   phoneDisplay: "312 622 2604",
@@ -12,19 +12,36 @@ export const SITE = {
 export const NAV = [
   { to: "/", label: "Inicio" },
   { to: "/nosotros", label: "Nosotros" },
-  { to: "/productos-servicios", label: "Productos y servicios" },
+  { to: "/productos-servicios", label: "Nuestros servicios" },
   { to: "/equipos", label: "Equipos" },
   { to: "/contacto", label: "Contacto" },
 ] as const;
 
 export type SocialId = "instagram" | "facebook" | "tiktok";
 
-// Only networks with a confirmed link are listed; add Facebook and TikTok here when available.
-export const SOCIALS: ReadonlyArray<{ id: SocialId; label: string; href: string }> = [
+export const SOCIALS: ReadonlyArray<{
+  id: SocialId;
+  label: string;
+  handle: string;
+  href: string;
+}> = [
   {
     id: "instagram",
     label: "Instagram",
-    href: "https://www.instagram.com/servi_tecoficial/?hl=es",
+    handle: "@servitec_ltda",
+    href: "https://www.instagram.com/servitec_ltda/",
+  },
+  {
+    id: "facebook",
+    label: "Facebook",
+    handle: "Servitec Ltda.",
+    href: "https://www.facebook.com/profile.php?id=61595504411362&locale=es_LA",
+  },
+  {
+    id: "tiktok",
+    label: "TikTok",
+    handle: "@servitec_ltda",
+    href: "https://www.tiktok.com/@servitec_ltda",
   },
 ];
 
