@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight, Pause, Play } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import hero from "@/assets/hero.jpg.asset.json";
@@ -76,18 +76,6 @@ function HeroVideo() {
         onPause={() => setPaused(true)}
         className="absolute inset-0 -z-20 size-full object-cover"
       />
-      <button
-        type="button"
-        aria-label={paused ? "Reproducir video de portada" : "Pausar video de portada"}
-        onClick={() => {
-          if (video.current?.paused) void video.current.play().catch(() => setPaused(true));
-          else video.current?.pause();
-        }}
-        className="btn btn-glass absolute top-5 right-5 z-10 px-4 py-3"
-      >
-        {paused ? <Play className="size-4" /> : <Pause className="size-4" />}
-        <span className="text-xs">{paused ? "Reproducir" : "Pausar"}</span>
-      </button>
     </>
   );
 }
