@@ -1,7 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Pause, Play } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 import hero from "@/assets/hero.jpg.asset.json";
+import heroVideo from "@/assets/servitec-portada.mp4.asset.json";
 import taller from "@/assets/taller-cnc.jpg.asset.json";
 import torno from "@/assets/torno.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
@@ -42,18 +44,59 @@ const MACHINES = [
   { name: "Corte por plasma", spec: "Hasta 3/4″ en inoxidable" },
 ] as const;
 
+function HeroVideo() {
+  const video = useRef<HTMLVideoElement>(null);
+  const [paused, setPaused] = useState(true);
+
+  useEffect(() => {
+    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => {
+      if (preference.matches) video.current?.pause();
+      else void video.current?.play().catch(() => setPaused(true));
+    };
+    sync();
+    preference.addEventListener("change", sync);
+    return () => preference.removeEventListener("change", sync);
+  }, []);
+
+  return (
+    <>
+      <video
+        ref={video}
+        data-testid="hero-video"
+        src={heroVideo.url}
+        poster={hero.url}
+        autoPlay={!paused}
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-hidden="true"
+        onPlay={() => setPaused(false)}
+        onPause={() => setPaused(true)}
+        className="absolute inset-0 -z-20 size-full object-cover"
+      />
+      <button
+        type="button"
+        aria-label={paused ? "Reproducir video de portada" : "Pausar video de portada"}
+        onClick={() => {
+          if (video.current?.paused) void video.current.play().catch(() => setPaused(true));
+          else video.current?.pause();
+        }}
+        className="btn btn-glass absolute top-5 right-5 z-10 px-4 py-3"
+      >
+        {paused ? <Play className="size-4" /> : <Pause className="size-4" />}
+        <span className="text-xs">{paused ? "Reproducir" : "Pausar"}</span>
+      </button>
+    </>
+  );
+}
+
 function Index() {
   return (
     <>
       <section className="relative isolate overflow-hidden bg-ink text-ink-foreground">
-        <img
-          src={hero.url}
-          alt=""
-          fetchPriority="high"
-          width={1350}
-          height={647}
-          className="ken-burns absolute inset-0 -z-20 size-full object-cover"
-        />
+        <HeroVideo />
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-ink/95 via-ink/70 to-ink/15" />
         <div className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-linear-to-t from-ink to-transparent" />
 
