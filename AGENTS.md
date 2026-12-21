@@ -32,7 +32,7 @@ use the editor.
 ## Project rules
 
 - Site-wide contact data, navigation, social links and the WhatsApp link builder live in `src/lib/site.ts`; never hard-code them in components (one place to update when the client changes a number or link).
-- Service groups and their items live in `src/lib/catalog.ts`, and equipment groups and their photos live in `src/lib/equipment.ts`; pages only render them so the home page and detail pages stay consistent.
+- Product/service lists live in `src/lib/catalog.ts` and the equipment list in `src/lib/equipment.ts`; pages only render them.
 - Shared layout pieces (header, footer, floating WhatsApp button, page hero, closing CTA) live in `src/components/site/` and are mounted in `src/routes/__root.tsx`.
 - Photos are Lovable Assets pointers in `src/assets/*.asset.json`; source photos are low resolution, so render product/service thumbnails small (about 130px or less) until the client supplies better ones.
 - Scroll animations: mark an element with `data-reveal` (or `data-reveal="image"` on an `<img>`, optional `data-reveal-delay={ms}`); the single observer in `src/components/site/ScrollReveal.tsx` reveals it. Do not add per-component IntersectionObservers for reveals. Styles are gated on `html.js` so content stays visible without scripts.

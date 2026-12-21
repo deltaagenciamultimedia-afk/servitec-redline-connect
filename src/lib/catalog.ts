@@ -1,15 +1,15 @@
-import tuerca from "@/assets/m-tuerca.jpg.asset.json";
-import tornillos from "@/assets/m-tornillos.jpg.asset.json";
-import acople from "@/assets/m-acople.jpg.asset.json";
-import coupling from "@/assets/m-coupling.jpg.asset.json";
-import eje from "@/assets/m-eje.jpg.asset.json";
-import bujes from "@/assets/m-bujes.jpg.asset.json";
-import estructuras from "@/assets/e-estructuras.jpg.asset.json";
-import escaleras from "@/assets/e-escaleras.jpg.asset.json";
-import barandas from "@/assets/e-barandas.jpg.asset.json";
-import mantenimiento from "@/assets/e-mantenimiento.jpg.asset.json";
-import propela from "@/assets/e-propela.jpg.asset.json";
-import manhole from "@/assets/e-manhole.jpg.asset.json";
+import tuerca from "@/assets/p-tuerca.jpg.asset.json";
+import eje from "@/assets/p-eje-propela.jpg.asset.json";
+import poleas from "@/assets/p-poleas.jpg.asset.json";
+import roldanas from "@/assets/p-roldanas.jpg.asset.json";
+import acople from "@/assets/p-acople.jpg.asset.json";
+import bujes from "@/assets/p-bujes.jpg.asset.json";
+import cnc from "@/assets/s-cnc.jpg.asset.json";
+import convencional from "@/assets/s-convencional.jpg.asset.json";
+import soldadura from "@/assets/s-soldadura.jpg.asset.json";
+import estructuras from "@/assets/s-estructuras.jpg.asset.json";
+import tanques from "@/assets/s-tanques.jpg.asset.json";
+import mantenimiento from "@/assets/s-mantenimiento.jpg.asset.json";
 
 export interface CatalogItem {
   name: string;
@@ -17,89 +17,74 @@ export interface CatalogItem {
   image: string;
 }
 
-export interface ServiceGroup {
-  id: string;
-  /** Short name used in lists and labels. */
-  label: string;
-  /** Full section heading on the services page. */
-  heading: string;
-  items: ReadonlyArray<CatalogItem>;
-}
-
-export const SERVICE_GROUPS: ReadonlyArray<ServiceGroup> = [
+export const PRODUCTS: ReadonlyArray<CatalogItem> = [
   {
-    id: "mecanizado",
-    label: "Mecanizado",
-    heading: "Servicios de mecanizado (convencional y CNC).",
-    items: [
-      {
-        name: "Tuerca para eje",
-        description: "Mecanizada a medida, con rosca de precisión para sistemas de propulsión.",
-        image: tuerca.url,
-      },
-      {
-        name: "Tornillos de acero",
-        description: "Tornillería especial mecanizada en acero, según plano o muestra.",
-        image: tornillos.url,
-      },
-      {
-        name: "Acople",
-        description: "Acoples mecanizados con tolerancias ajustadas para transmisión de potencia.",
-        image: acople.url,
-      },
-      {
-        name: "Coupling",
-        description: "Couplings bridados mecanizados a medida para la unión de ejes.",
-        image: coupling.url,
-      },
-      {
-        name: "Eje",
-        description: "Fabricación y mecanizado de ejes a la medida de cada equipo.",
-        image: eje.url,
-      },
-      {
-        name: "Bujes de bronce",
-        description: "Bujes y anillos en bronce, fabricados a la medida de cada equipo.",
-        image: bujes.url,
-      },
-    ],
+    name: "Tuerca para eje de propulsor",
+    description: "Mecanizada a medida, con rosca de precisión para sistemas de propulsión.",
+    image: tuerca.url,
   },
   {
-    id: "soldadura",
-    label: "Estructuras y soldadura",
-    heading: "Estructuras y elementos soldados.",
-    items: [
-      {
-        name: "Estructuras metálicas",
-        description: "Fabricación y montaje de pasarelas, plataformas y soportes en general.",
-        image: estructuras.url,
-      },
-      {
-        name: "Escaleras",
-        description: "Escaleras metálicas fabricadas a medida para uso industrial.",
-        image: escaleras.url,
-      },
-      {
-        name: "Barandas",
-        description: "Barandas de seguridad para plataformas, pasarelas y áreas de trabajo.",
-        image: barandas.url,
-      },
-      {
-        name: "Mantenimiento y reparación",
-        description:
-          "Reparación de componentes de maquinaria y trabajos para embarcaciones marítimas y fluviales.",
-        image: mantenimiento.url,
-      },
-      {
-        name: "Mantenimiento de polea",
-        description: "Limpieza, recuperación y puesta a punto del componente.",
-        image: propela.url,
-      },
-      {
-        name: "Tapa manhole",
-        description: "Fabricación de tapas manhole en acero para tanques y embarcaciones.",
-        image: manhole.url,
-      },
-    ],
+    name: "Eje de cola y propela",
+    description: "Fabricación y mecanizado de ejes de cola, conos y cuñeros para embarcaciones.",
+    image: eje.url,
+  },
+  {
+    name: "Poleas en fundición gris",
+    description: "Fabricación y reconstrucción de poleas según plano o muestra.",
+    image: poleas.url,
+  },
+  {
+    name: "Roldanas",
+    description: "Roldanas mecanizadas en acero para sistemas de izaje y transmisión.",
+    image: roldanas.url,
+  },
+  {
+    name: "Acople",
+    description: "Acoples mecanizados con tolerancias ajustadas para transmisión de potencia.",
+    image: acople.url,
+  },
+  {
+    name: "Bujes de bronce",
+    description: "Bujes y anillos en bronce, fabricados a la medida de cada equipo.",
+    image: bujes.url,
+  },
+];
+
+export const SERVICES: ReadonlyArray<CatalogItem> = [
+  {
+    name: "Mecanizado CNC",
+    description:
+      "Torno y centro de mecanizado con control numérico computarizado para piezas de alta precisión y series repetibles.",
+    image: cnc.url,
+  },
+  {
+    name: "Mecanizado convencional",
+    description:
+      "Torno, fresadora, taladro y cepillo para fabricar o reparar ejes, chumaceras, bujes, piñones, bridas y tornillería especial.",
+    image: convencional.url,
+  },
+  {
+    name: "Soldadura y corte",
+    description:
+      "Soldadura en procesos GMAW, MIG y TIG, y cortes con plasma y oxicorte en acero al carbono e inoxidable.",
+    image: soldadura.url,
+  },
+  {
+    name: "Estructuras metálicas",
+    description:
+      "Fabricación y montaje de pasarelas, plataformas, barandas, escaleras y soportes en general.",
+    image: estructuras.url,
+  },
+  {
+    name: "Ductos, tanques y tuberías",
+    description:
+      "Prefabricación, montaje y reparación de ductos, tolvas, tanques, transiciones y redes de tubería de baja y alta presión.",
+    image: tanques.url,
+  },
+  {
+    name: "Mantenimiento y reparación",
+    description:
+      "Reparación de componentes de maquinaria, mantenimiento de intercambiadores de calor y trabajos para embarcaciones marítimas y fluviales.",
+    image: mantenimiento.url,
   },
 ];

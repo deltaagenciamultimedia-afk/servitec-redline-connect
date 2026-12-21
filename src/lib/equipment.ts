@@ -1,34 +1,11 @@
-import mecanizado from "@/assets/eq-mecanizado.jpg.asset.json";
-import plasma from "@/assets/eq-plasma.jpg.asset.json";
-import pulidora from "@/assets/eq-pulidora.jpg.asset.json";
-import soldador from "@/assets/eq-soldador.jpg.asset.json";
-
-export interface EquipmentPhoto {
-  src: string;
-  alt: string;
-  width: number;
-  height: number;
-  /** Product shots on a white background are shown whole instead of cropped. */
-  contain?: boolean;
-}
-
 export interface EquipmentGroup {
   title: string;
-  photos?: ReadonlyArray<EquipmentPhoto>;
   items: ReadonlyArray<{ name: string; model: string; specs: string }>;
 }
 
 export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
   {
     title: "Mecanizado",
-    photos: [
-      {
-        src: mecanizado.url,
-        alt: "Fresado de una pieza en el centro de mecanizado",
-        width: 196,
-        height: 436,
-      },
-    ],
     items: [
       {
         name: "Centro de mecanizado CNC",
@@ -68,14 +45,12 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
       {
         name: "Fresadora",
         model: "Lagun FU 5",
-        specs:
-          "Recorrido longitudinal 56″, transversal 18″ · altura sobre mesa 19″ · mesa giratoria a 45°",
+        specs: "Recorrido longitudinal 56″, transversal 18″ · altura sobre mesa 19″ · mesa giratoria a 45°",
       },
       {
         name: "Cepillo limadora",
         model: "Gould & Eberhardt",
-        specs:
-          "Recorrido longitudinal 16″, transversal 17″ · altura máxima sobre prensa y mesa 16″",
+        specs: "Recorrido longitudinal 16″, transversal 17″ · altura máxima sobre prensa y mesa 16″",
       },
       {
         name: "Taladro semirradial",
@@ -86,16 +61,6 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
   },
   {
     title: "Corte",
-    photos: [
-      { src: plasma.url, alt: "Mesa de corte por plasma", width: 259, height: 217 },
-      {
-        src: pulidora.url,
-        alt: "Cortadora manual de disco",
-        width: 368,
-        height: 368,
-        contain: true,
-      },
-    ],
     items: [
       { name: "Sierra eléctrica", model: "Uniz", specs: "Hasta Ø 10″" },
       {
@@ -110,9 +75,6 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
   },
   {
     title: "Soldadura",
-    photos: [
-      { src: soldador.url, alt: "Equipo de soldadura", width: 490, height: 279, contain: true },
-    ],
     items: [
       { name: "Motosoldador", model: "Miller", specs: "250 A · dos tomas de 220 V y dos de 110 V" },
       { name: "Máquina MIG", model: "Millermatic 252", specs: "250 A" },

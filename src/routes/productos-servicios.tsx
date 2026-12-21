@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import centro from "@/assets/centro-mecanizado.jpg.asset.json";
+import taller from "@/assets/taller-cnc.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { Eyebrow, PageHero } from "@/components/site/PageHero";
-import { SERVICE_GROUPS, type CatalogItem } from "@/lib/catalog";
+import { PRODUCTS, SERVICES, type CatalogItem } from "@/lib/catalog";
 
-const TITLE = "Nuestros servicios — SERVITEC LTDA.";
+const TITLE = "Productos y servicios — SERVITEC LTDA.";
 const DESCRIPTION =
-  "Servicios de mecanizado convencional y CNC, y fabricación de estructuras y elementos soldados para la industria.";
+  "Productos mecanizados a medida y servicios de mecanizado CNC y convencional, soldadura, estructuras metálicas, tuberías y mantenimiento industrial.";
 
 export const Route = createFileRoute("/productos-servicios")({
   head: () => ({
@@ -59,40 +59,42 @@ function ProductosServicios() {
   return (
     <>
       <PageHero
-        eyebrow="Del plano a la pieza terminada"
-        title="Nuestros servicios."
+        eyebrow="Productos y servicios"
+        title="Del plano a la pieza terminada."
         image={{
-          src: centro.url,
-          alt: "Centro de mecanizado CNC en el taller de Servitec",
-          width: 546,
-          height: 410,
+          src: taller.url,
+          alt: "Taller de mecanizado CNC de Servitec",
+          width: 710,
+          height: 846,
         }}
       >
         <p>
-          Fabricamos y reparamos partes de maquinaria en acero, fundición nodular y gris, bronce,
-          aluminio y otros materiales, y prestamos servicios de mecanizado, soldadura y montaje.
+          Fabricamos y reparamos partes de maquinaria en acero, fundición nodular y gris, bronce y
+          aluminio, y prestamos servicios de mecanizado, soldadura y montaje.
         </p>
       </PageHero>
 
-      {SERVICE_GROUPS.map((group, groupIndex) => (
-        <section
-          key={group.id}
-          id={group.id}
-          className={`scroll-mt-24 ${groupIndex % 2 === 1 ? "bg-secondary" : ""}`}
-        >
-          <div className="container-site py-20 lg:py-28">
-            <div data-reveal className="mb-12">
-              <Eyebrow>
-                {String(groupIndex + 1).padStart(2, "0")} · {group.label}
-              </Eyebrow>
-              <h2 className="mt-6 max-w-3xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
-                {group.heading}
-              </h2>
-            </div>
-            <CatalogList items={group.items} />
+      <section id="productos" className="container-site scroll-mt-24 py-20 lg:py-28">
+        <div data-reveal className="mb-12">
+          <Eyebrow>01 · Productos</Eyebrow>
+          <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+            Componentes mecanizados a medida.
+          </h2>
+        </div>
+        <CatalogList items={PRODUCTS} />
+      </section>
+
+      <section id="servicios" className="scroll-mt-24 bg-secondary">
+        <div className="container-site py-20 lg:py-28">
+          <div data-reveal className="mb-12">
+            <Eyebrow>02 · Servicios</Eyebrow>
+            <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
+              Mecanizado, soldadura y mantenimiento industrial.
+            </h2>
           </div>
-        </section>
-      ))}
+          <CatalogList items={SERVICES} />
+        </div>
+      </section>
 
       <div className="pt-20 lg:pt-28">
         <ClosingCta />
