@@ -1,6 +1,6 @@
 export const SITE = {
   name: "SERVITEC LTDA.",
-  tagline: "Ingeniería, precisión y compromiso al servicio de sus proyectos.",
+  tagline: "Soluciones Metalmecánicas confiables para cada proyecto.",
   closing:
     "Soluciones a medida para la industria. No solo fabricamos piezas, construimos confianza.",
   phoneDisplay: "312 622 2604",
