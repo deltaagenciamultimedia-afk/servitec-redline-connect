@@ -113,7 +113,7 @@ function Index() {
                 <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
               <Link to="/productos-servicios" className="btn btn-glass">
-                Productos y servicios
+                Nuestros servicios
               </Link>
             </div>
           </div>
@@ -193,7 +193,7 @@ function Index() {
         <div className="container-site py-20 lg:py-32">
           <div data-reveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div>
-              <Eyebrow>Productos y servicios</Eyebrow>
+              <Eyebrow>Nuestros servicios</Eyebrow>
               <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
                 Del plano a la pieza terminada.
               </h2>
@@ -206,7 +206,7 @@ function Index() {
 
           <div className="mt-14 grid gap-6 lg:grid-cols-2">
             {[
-              { title: "Productos", items: PRODUCTS },
+              { title: "Mecanizado", items: PRODUCTS },
               { title: "Servicios", items: SERVICES },
             ].map((group, groupIndex) => (
               <div
