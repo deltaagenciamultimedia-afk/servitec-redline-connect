@@ -186,16 +186,6 @@ function Index() {
               className="aspect-4/5 w-full object-cover object-[42%_center]"
             />
           </div>
-          <div className="surface absolute -bottom-6 left-5 flex items-center gap-4 px-6 py-4 shadow-lift lg:-left-8">
-            <span className="font-display text-4xl font-semibold tracking-tight text-primary">
-              46+
-            </span>
-            <span className="text-sm leading-snug text-muted-foreground">
-              años de
-              <br />
-              experiencia
-            </span>
-          </div>
         </div>
       </section>
 
