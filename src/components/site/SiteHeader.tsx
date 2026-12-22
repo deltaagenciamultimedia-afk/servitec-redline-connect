@@ -43,7 +43,7 @@ export function SiteHeader() {
         className="absolute inset-x-0 -bottom-px h-0.5 origin-left scale-x-0 bg-primary"
       />
       <div
-        className={`container-site flex items-center justify-between gap-6 transition-[height] duration-300 ${scrolled ? "h-15" : "h-18"}`}
+        className={`container-site flex items-center justify-between gap-6 transition-[height] duration-300 ${scrolled ? "h-18" : "h-20"}`}
       >
         <Link to="/" aria-label="Servitec, ir al inicio" className="shrink-0">
           <Logo />
