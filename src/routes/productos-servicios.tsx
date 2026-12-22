@@ -5,9 +5,9 @@ import { ClosingCta } from "@/components/site/ClosingCta";
 import { Eyebrow, PageHero } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES, type CatalogItem } from "@/lib/catalog";
 
-const TITLE = "Productos y servicios — SERVITEC LTDA.";
+const TITLE = "Nuestros servicios — SERVITEC LTDA.";
 const DESCRIPTION =
-  "Productos mecanizados a medida y servicios de mecanizado CNC y convencional, soldadura, estructuras metálicas, tuberías y mantenimiento industrial.";
+  "Servicios de mecanizado CNC y convencional, soldadura, estructuras metálicas, tuberías y mantenimiento industrial.";
 
 export const Route = createFileRoute("/productos-servicios")({
   head: () => ({
@@ -59,7 +59,7 @@ function ProductosServicios() {
   return (
     <>
       <PageHero
-        eyebrow="Productos y servicios"
+        eyebrow="Nuestros servicios"
         title="Del plano a la pieza terminada."
         image={{
           src: tallerCnc.url,
@@ -76,7 +76,7 @@ function ProductosServicios() {
 
       <section id="productos" className="container-site scroll-mt-24 py-20 lg:py-28">
         <div data-reveal className="mb-12">
-          <Eyebrow>01 · Productos</Eyebrow>
+          <Eyebrow>01 · Servicios</Eyebrow>
           <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
             Servicios de mecanizado (Convencional y CNC).
           </h2>
