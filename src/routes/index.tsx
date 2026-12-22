@@ -206,7 +206,7 @@ function Index() {
 
           <div className="mt-14 grid gap-6 lg:grid-cols-2">
             {[
-              { title: "Mecanizado", items: PRODUCTS },
+              { title: "Servicios de mecanizado (convencional y CNC).", items: PRODUCTS },
               { title: "Servicios", items: SERVICES },
             ].map((group, groupIndex) => (
               <div
