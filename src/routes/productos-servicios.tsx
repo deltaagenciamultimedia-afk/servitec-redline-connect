@@ -69,8 +69,8 @@ function ProductosServicios() {
         }}
       >
         <p>
-          Fabricamos y reparamos partes de maquinaria en acero, fundición nodular y gris, bronce y
-          aluminio, y prestamos servicios de mecanizado, soldadura y montaje.
+          Fabricamos y reparamos partes de maquinaria en acero, fundición nodular y gris, bronce,
+          aluminio y otros materiales, y prestamos servicios de mecanizado, soldadura y montaje.
         </p>
       </PageHero>
 
