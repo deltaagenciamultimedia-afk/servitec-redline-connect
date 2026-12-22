@@ -204,23 +204,10 @@ function Index() {
             </Link>
           </div>
 
-          <div className="mt-14 grid gap-6 lg:grid-cols-2">
-            {[
-              { title: "Mecanizado", items: PRODUCTS },
-              { title: "Servicios", items: SERVICES },
-            ].map((group, groupIndex) => (
-              <div
-                key={group.title}
-                data-reveal
-                data-reveal-delay={groupIndex * 140}
-                className="surface p-6 sm:p-8 lg:p-10"
-              >
-                <div className="flex items-center gap-4">
-                  <span className="index-badge">0{groupIndex + 1}</span>
-                  <h3 className="text-2xl font-semibold lg:text-3xl">{group.title}</h3>
-                </div>
-                <ul className="mt-6 space-y-1">
-                  {group.items.map((item, index) => (
+          <div data-reveal className="surface mt-14 p-6 sm:p-8 lg:p-10">
+                <h3 className="text-2xl font-semibold lg:text-3xl">Servicios</h3>
+                <ul className="mt-6 grid gap-x-10 gap-y-1 lg:grid-cols-2">
+                  {[...PRODUCTS, ...SERVICES].map((item, index) => (
                     <li
                       key={item.name}
                       data-reveal
@@ -241,8 +228,6 @@ function Index() {
                     </li>
                   ))}
                 </ul>
-              </div>
-            ))}
           </div>
         </div>
       </section>
