@@ -39,7 +39,7 @@ function Nosotros() {
     <>
       <PageHero
         eyebrow="Nosotros"
-        title="Conoce a Servitec"
+        title="Conoce quiénes somos"
         image={{
           src: fachada.url,
           alt: "Fachada de la sede de Servitec",
