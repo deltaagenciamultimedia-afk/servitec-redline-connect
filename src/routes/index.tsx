@@ -340,7 +340,7 @@ function Index() {
         </div>
         <ClientLogos />
         <ul className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-4">
-          {CLIENTS.filter((client) => !["Promigas", "Essentia", "Coltugs"].includes(client)).map((client, index) => (
+          {CLIENTS.filter((client) => !["Promigas", "Essentia", "Coltugs", "Reficar"].includes(client)).map((client, index) => (
             <li key={client} data-reveal data-reveal-delay={index * 50}>
               <div className="text-center font-display text-sm font-medium text-muted-foreground">
                 {client}

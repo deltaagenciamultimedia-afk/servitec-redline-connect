@@ -8,6 +8,7 @@ import rioGrande from "@/assets/cliente-naviera-rio-grande.jpg.asset.json";
 import coltugs from "@/assets/cliente-coltugs.jpg.asset.json";
 import tgs from "@/assets/cliente-tgs.jpg.asset.json";
 import ferrocortes from "@/assets/cliente-ferrocortes.jpg.asset.json";
+import reficar from "@/assets/cliente-reficar.jpg.asset.json";
 
 export const CLIENT_LOGOS = [
   { name: "Promigas", src: promigas.url },
@@ -20,4 +21,5 @@ export const CLIENT_LOGOS = [
   { name: "Coltugs", src: coltugs.url },
   { name: "TGS", src: tgs.url },
   { name: "Ferrocortes", src: ferrocortes.url },
+  { name: "Reficar", src: reficar.url },
 ] as const;
