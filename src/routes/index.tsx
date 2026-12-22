@@ -16,7 +16,7 @@ import { CLIENTS, SITE } from "@/lib/site";
 
 const TITLE = "SERVITEC LTDA. — Ingeniería, precisión y compromiso";
 const DESCRIPTION =
-  "Empresa metalmecánica con más de 46 años de experiencia en fabricación, reparación y mantenimiento de componentes mecanizados y estructuras soldadas.";
+  "Empresa metalmecánica con más de 47 años de experiencia en fabricación, reparación y mantenimiento de componentes mecanizados y estructuras soldadas.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/")({
 });
 
 const STATS = [
-  { value: "46+", label: "Años de experiencia" },
+  { value: "47+", label: "Años de experiencia" },
   { value: "ISO 9001", label: "Calidad certificada desde 2005" },
   { value: "ISO 45001", label: "Seguridad y salud en el trabajo" },
 ] as const;
@@ -92,7 +92,7 @@ function Index() {
         <div className="container-site flex min-h-[min(calc(100svh-4.5rem),54rem)] flex-col justify-end pt-24 pb-10 lg:pb-14">
           <div className="max-w-4xl">
             <div className="rise-in">
-              <Eyebrow tone="dark">Industria metalmecánica · Más de 46 años</Eyebrow>
+              <Eyebrow tone="dark">Industria metalmecánica · Más de 47 años</Eyebrow>
             </div>
             <h1 className="mt-7 text-[2.6rem] leading-[1.02] font-semibold sm:text-6xl lg:text-[5.25rem]">
               <AnimatedHeadline text={SITE.tagline} delay={200} />
@@ -129,9 +129,9 @@ function Index() {
               >
                 <dt className="sr-only">{stat.label}</dt>
                 <dd className="font-display text-3xl font-semibold tracking-tight lg:text-4xl">
-                  {stat.value === "46+" ? (
+                  {stat.value === "47+" ? (
                     <>
-                      <CountUp to={46} delay={1300} />+
+                      <CountUp to={47} delay={1300} />+
                     </>
                   ) : (
                     stat.value
@@ -148,14 +148,14 @@ function Index() {
         <div data-reveal className="lg:col-span-7">
           <Eyebrow>Conoce a Servitec</Eyebrow>
           <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
-            Más de 46 años ofreciendo soluciones de alta calidad a la industria.
+            Más de 47 años ofreciendo soluciones de alta calidad a la industria.
           </h2>
           <div className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground lg:text-lg">
             <p>
-              SERVITEC LTDA. es una empresa metalmecánica con más de 46 años de experiencia, próxima
-              a cumplir 47 años de trayectoria, reconocida por ofrecer soluciones de alta calidad en
-              la fabricación, reparación y mantenimiento de componentes mecanizados y estructuras
-              soldadas para la industria en general.
+              SERVITEC LTDA. es una empresa metalmecánica con más de 47 años de trayectoria,
+              reconocida por ofrecer soluciones de alta calidad en la fabricación, reparación y
+              mantenimiento de componentes mecanizados y estructuras soldadas para la industria en
+              general.
             </p>
             <p>
               Contamos con un equipo de trabajo altamente calificado y comprometido con la

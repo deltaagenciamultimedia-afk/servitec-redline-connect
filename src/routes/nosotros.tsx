@@ -8,7 +8,7 @@ import { DarkPanel, Eyebrow, PageHero } from "@/components/site/PageHero";
 
 const TITLE = "Nosotros — SERVITEC LTDA.";
 const DESCRIPTION =
-  "Conozca a Servitec: más de 46 años de trayectoria, misión, visión, certificaciones ISO 9001 e ISO 45001 y política de gestión integral.";
+  "Conozca a Servitec: más de 47 años de trayectoria, misión, visión, certificaciones ISO 9001 e ISO 45001 y política de gestión integral.";
 
 export const Route = createFileRoute("/nosotros")({
   head: () => ({
@@ -48,8 +48,7 @@ function Nosotros() {
         }}
       >
         <p>
-          Una empresa metalmecánica con más de 46 años de experiencia, próxima a cumplir 47 años de
-          trayectoria.
+          Una empresa metalmecánica con más de 47 años de experiencia.
         </p>
       </PageHero>
 

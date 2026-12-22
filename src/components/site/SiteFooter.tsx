@@ -16,7 +16,7 @@ export function SiteFooter() {
           <div>
             <LogoOnDark />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-muted">
-              Más de 46 años fabricando, reparando y manteniendo componentes mecanizados y
+              Más de 47 años fabricando, reparando y manteniendo componentes mecanizados y
               estructuras soldadas para la industria.
             </p>
           </div>
