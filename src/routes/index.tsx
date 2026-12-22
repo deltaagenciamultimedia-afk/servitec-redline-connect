@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import hero from "@/assets/hero.jpg.asset.json";
 import heroVideo from "@/assets/servitec-portada.mp4.asset.json";
 import operadorCnc from "@/assets/operador-cnc-taller.png.asset.json";
-import torno from "@/assets/torno.jpg.asset.json";
+import centroMecanizado from "@/assets/centro-mecanizado-portada.png.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { ClientLogos } from "@/components/site/ClientLogos";
@@ -277,12 +277,12 @@ function Index() {
           <div data-reveal className="lg:col-span-7">
             <div className="media">
               <img
-                src={torno.url}
-                alt="Torno paralelo CW62100 en el taller de Servitec"
+                src={centroMecanizado.url}
+                alt="Centro de mecanizado CNC en el taller de Servitec"
                 data-reveal="image"
                 loading="lazy"
-                width={1051}
-                height={533}
+                width={1448}
+                height={1086}
                 className="aspect-4/3 w-full object-cover"
               />
             </div>
