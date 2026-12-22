@@ -12,7 +12,7 @@ export const SITE = {
 export const NAV = [
   { to: "/", label: "Inicio" },
   { to: "/nosotros", label: "Nosotros" },
-  { to: "/productos-servicios", label: "Productos y servicios" },
+  { to: "/productos-servicios", label: "Nuestros servicios" },
   { to: "/equipos", label: "Equipos" },
   { to: "/contacto", label: "Contacto" },
 ] as const;
