@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Ruler } from "lucide-react";
 
 import mecanizado from "@/assets/mecanizado-equipos.png.asset.json";
+import procesoMecanizado from "@/assets/mecanizado-proceso.jpeg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { PageHero } from "@/components/site/PageHero";
 import { EQUIPMENT } from "@/lib/equipment";
@@ -65,9 +66,23 @@ function Equipos() {
             data-reveal
             className="surface grid gap-6 p-6 sm:p-8 lg:grid-cols-12 lg:gap-12 lg:p-10"
           >
-            <div className="flex items-center gap-4 lg:col-span-3 lg:flex-col lg:items-start">
-              <span className="index-badge">{String(groupIndex + 1).padStart(2, "0")}</span>
-              <h2 className="text-2xl font-semibold lg:text-3xl">{group.title}</h2>
+            <div className="lg:col-span-3">
+              <div className="flex items-center gap-4 lg:flex-col lg:items-start">
+                <span className="index-badge">{String(groupIndex + 1).padStart(2, "0")}</span>
+                <h2 className="text-2xl font-semibold lg:text-3xl">{group.title}</h2>
+              </div>
+              {group.title === "Mecanizado" && (
+                <div className="media mt-6 max-w-72">
+                  <img
+                    src={procesoMecanizado.url}
+                    alt="Mecanizado de una pieza metálica con refrigerante"
+                    width={720}
+                    height={1600}
+                    loading="lazy"
+                    className="h-auto w-full"
+                  />
+                </div>
+              )}
             </div>
             <ul className="divide-y divide-border/70 lg:col-span-9">
               {group.items.map((item) => (
