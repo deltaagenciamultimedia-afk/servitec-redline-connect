@@ -2,6 +2,4 @@
 
 Open items, all waiting on the client:
 
-- Add "Equipo Servitec" photo section on /nosotros (photos not provided yet).
-- Replace low-resolution product, service and machinery photos with new high-quality ones (client files, or generated images once media spending is approved in the project).
 - Confirm 312 622 2604 is also the WhatsApp number.
