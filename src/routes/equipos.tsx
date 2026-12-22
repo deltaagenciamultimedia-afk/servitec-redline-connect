@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Ruler } from "lucide-react";
 
+import cortePlasma from "@/assets/corte-plasma-cnc.png.asset.json";
 import mecanizado from "@/assets/mecanizado-equipos.png.asset.json";
 import procesoMecanizado from "@/assets/mecanizado-proceso.jpeg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
@@ -78,6 +79,18 @@ function Equipos() {
                     alt="Mecanizado de una pieza metálica con refrigerante"
                     width={720}
                     height={1600}
+                    loading="lazy"
+                    className="h-auto w-full"
+                  />
+                </div>
+              )}
+              {group.title === "Corte" && (
+                <div className="media mt-6 max-w-72">
+                  <img
+                    src={cortePlasma.url}
+                    alt="Mesa de corte por plasma CNC cortando una lámina de acero"
+                    width={1370}
+                    height={1148}
                     loading="lazy"
                     className="h-auto w-full"
                   />
