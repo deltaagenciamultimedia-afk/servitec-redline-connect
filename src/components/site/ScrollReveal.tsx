@@ -36,7 +36,8 @@ export function ScrollReveal() {
           io.unobserve(entry.target);
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -6% 0px" },
+      // Tall equipment sections must reveal even when they exceed the viewport height.
+      { threshold: 0.01, rootMargin: "0px 0px -5% 0px" },
     );
 
     const imageIo = new IntersectionObserver(

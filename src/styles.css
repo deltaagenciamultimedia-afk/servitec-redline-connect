@@ -415,10 +415,18 @@
 /* Scroll reveal: only hidden once the page script has marked <html class="js">. */
 .js [data-reveal] {
   opacity: 0;
-  transform: translate3d(0, 32px, 0);
+  transform: translate3d(0, 24px, 0);
   transition:
-    opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
-    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+    opacity 0.75s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.js [data-reveal="left"] {
+  transform: translate3d(-24px, 0, 0);
+}
+
+.js [data-reveal="right"] {
+  transform: translate3d(24px, 0, 0);
 }
 
 .js [data-reveal="image"] {
@@ -430,7 +438,8 @@
     transform 1.8s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.js [data-reveal].is-visible {
+.js [data-reveal].is-visible,
+.js [data-reveal]:focus-within {
   opacity: 1;
   transform: none;
   clip-path: inset(0 0 0 0);
@@ -490,7 +499,10 @@
   .line-grow {
     animation: none;
   }
-  .js [data-reveal] {
+  .js [data-reveal],
+  .js [data-reveal="left"],
+  .js [data-reveal="right"],
+  .js [data-reveal="image"] {
     opacity: 1;
     transform: none;
     clip-path: none;

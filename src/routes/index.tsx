@@ -145,7 +145,7 @@ function Index() {
       </section>
 
       <section className="container-site grid gap-14 py-20 lg:grid-cols-12 lg:items-center lg:gap-16 lg:py-32">
-        <div data-reveal className="lg:col-span-7">
+        <div data-reveal="left" className="lg:col-span-7">
           <Eyebrow>Conoce a Servitec</Eyebrow>
           <h2 className="mt-6 text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
             Más de 47 años ofreciendo soluciones de alta calidad a la industria.
@@ -174,7 +174,7 @@ function Index() {
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
-        <div data-reveal data-reveal-delay={120} className="relative lg:col-span-5">
+        <div data-reveal="right" data-reveal-delay={120} className="relative lg:col-span-5">
           <div className="media">
             <img
               src={operadorCnc.url}
@@ -220,9 +220,11 @@ function Index() {
                   <h3 className="text-2xl font-semibold lg:text-3xl">{group.title}</h3>
                 </div>
                 <ul className="mt-6 space-y-1">
-                  {group.items.map((item) => (
+                  {group.items.map((item, index) => (
                     <li
                       key={item.name}
+                      data-reveal
+                      data-reveal-delay={(index % 3) * 60}
                       className="group -mx-3 grid grid-cols-[3.5rem_minmax(0,1fr)] items-center gap-4 rounded-2xl px-3 py-2.5 transition-colors hover:bg-secondary"
                     >
                       <img
@@ -257,9 +259,11 @@ function Index() {
               mantenimiento y calibración en laboratorios acreditados.
             </p>
             <ul className="mt-8 space-y-2.5">
-              {MACHINES.map((machine) => (
+              {MACHINES.map((machine, index) => (
                 <li
                   key={machine.name}
+                  data-reveal
+                  data-reveal-delay={index * 60}
                   className="surface flex items-center justify-between gap-4 rounded-2xl px-5 py-3.5"
                 >
                   <span className="min-w-0 font-medium">{machine.name}</span>

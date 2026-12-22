@@ -92,10 +92,10 @@ function Contacto() {
       </PageHero>
 
       <section className="container-site grid gap-12 py-20 lg:grid-cols-12 lg:gap-16 lg:py-28">
-        <div data-reveal className="lg:col-span-6">
+        <div className="lg:col-span-6">
           <ul className="space-y-3">
-            {channels.map((channel) => (
-              <li key={channel.label}>
+            {channels.map((channel, index) => (
+              <li key={channel.label} data-reveal="left" data-reveal-delay={(index % 3) * 70}>
                 <a
                   href={channel.href}
                   {...(channel.external ? { target: "_blank", rel: "noreferrer" } : {})}
@@ -117,7 +117,7 @@ function Contacto() {
           </ul>
         </div>
 
-        <div data-reveal className="lg:col-span-6">
+        <div data-reveal="right" data-reveal-delay={120} className="lg:col-span-6">
           <form onSubmit={handleSubmit} className="surface p-7 shadow-lift sm:p-10">
             <h2 className="text-2xl font-semibold sm:text-3xl">Solicite una cotización</h2>
             <p className="mt-2 text-sm text-muted-foreground">

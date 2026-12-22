@@ -78,7 +78,7 @@ function ProductosServicios() {
         <div data-reveal className="mb-12">
           <Eyebrow>01 · Servicios</Eyebrow>
           <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
-            Servicios de mecanizado (Convencional y CNC).
+            Servicios de mecanizado (convencional y CNC).
           </h2>
         </div>
         <CatalogList items={PRODUCTS} />
@@ -89,7 +89,7 @@ function ProductosServicios() {
           <div data-reveal className="mb-12">
             <Eyebrow>02 · Servicios</Eyebrow>
             <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] font-semibold sm:text-4xl lg:text-5xl">
-              Estructuras y Elementos Soldados.
+              Estructuras y elementos soldados.
             </h2>
           </div>
           <CatalogList items={SERVICES} />

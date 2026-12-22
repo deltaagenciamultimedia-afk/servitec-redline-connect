@@ -69,7 +69,7 @@ function Equipos() {
             data-reveal
             className="surface grid gap-6 p-6 sm:p-8 lg:grid-cols-12 lg:gap-12 lg:p-10"
           >
-            <div className="lg:col-span-3">
+            <div data-reveal="left" className="lg:col-span-3">
               <div className="flex items-center gap-4 lg:flex-col lg:items-start">
                 <span className="index-badge">{String(groupIndex + 1).padStart(2, "0")}</span>
                 <h2 className="text-2xl font-semibold lg:text-3xl">{group.title}</h2>
@@ -124,9 +124,11 @@ function Equipos() {
               )}
             </div>
             <ul className="divide-y divide-border/70 lg:col-span-9">
-              {group.items.map((item) => (
+              {group.items.map((item, index) => (
                 <li
                   key={`${item.name}-${item.model}`}
+                  data-reveal
+                  data-reveal-delay={(index % 3) * 60}
                   className="grid gap-1 py-4 first:pt-0 last:pb-0 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] sm:gap-8"
                 >
                   <div className="min-w-0">
