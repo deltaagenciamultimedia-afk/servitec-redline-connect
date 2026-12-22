@@ -88,14 +88,11 @@ function Nosotros() {
             </span>
             <h2 className="mt-6 text-2xl font-semibold lg:text-3xl">Misión</h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground lg:text-lg">
-              En SERVITEC LTDA. trabajamos para impulsar el desarrollo de la industria mediante la
-              fabricación, reparación y mantenimiento de componentes mecanizados y estructuras
-              soldadas, ofreciendo soluciones confiables, seguras y de alta calidad. Contamos con un
-              equipo humano altamente calificado, tecnología adecuada y un Sistema de Gestión
-              Integral que nos permite satisfacer las necesidades de nuestros clientes, generar
-              valor para nuestros colaboradores, fortalecer las relaciones con proveedores y
-              contribuir al bienestar de la comunidad y al crecimiento sostenible de la
-              organización.
+              En SERVITEC LTDA. contribuimos al desarrollo de la industria ofreciendo soluciones de
+              fabricación y recuperación de componentes mecanizados y soldados. Nos respaldamos en
+              un equipo humano competente, tecnologías adecuadas y un Sistema de Gestión Integral
+              que garantiza la calidad de nuestros servicios, promueve la mejora continua y genera
+              valor para nuestros clientes, proveedores y accionistas.
             </p>
           </article>
           <article data-reveal data-reveal-delay={140} className="surface p-7 sm:p-10">
@@ -104,11 +101,9 @@ function Nosotros() {
             </span>
             <h2 className="mt-6 text-2xl font-semibold lg:text-3xl">Visión</h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground lg:text-lg">
-              Ser reconocidos como el aliado estratégico y proveedor de confianza en servicios
-              metalmecánicos, destacándonos por la excelencia en la atención, la calidad de nuestros
-              procesos, el cumplimiento de nuestros compromisos y la innovación constante. Buscamos
-              generar valor para nuestros clientes, garantizando un crecimiento rentable, sostenible
-              y orientado al desarrollo continuo de la industria.
+              Consolidarnos para el año 2030 como el proveedor de confianza de servicios
+              metalmecánicos de nuestros clientes, por la excelente atención, calidad, cumplimiento
+              e innovación en el servicio, garantizando un crecimiento rentable y sostenible.
             </p>
           </article>
         </div>
