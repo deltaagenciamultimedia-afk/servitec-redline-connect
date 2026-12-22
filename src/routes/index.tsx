@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import hero from "@/assets/hero.jpg.asset.json";
 import heroVideo from "@/assets/servitec-portada.mp4.asset.json";
-import operadorCnc from "@/assets/operador-cnc.png.asset.json";
+import operadorCnc from "@/assets/operador-cnc-taller.png.asset.json";
 import torno from "@/assets/torno.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
