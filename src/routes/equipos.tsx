@@ -79,6 +79,7 @@ function Equipos() {
                   <img
                     src={procesoMecanizado.url}
                     alt="Mecanizado de una pieza metálica con refrigerante"
+                    data-reveal="image"
                     width={720}
                     height={1600}
                     loading="lazy"
@@ -91,6 +92,7 @@ function Equipos() {
                   <img
                     src={cortePlasma.url}
                     alt="Mesa de corte por plasma CNC cortando una lámina de acero"
+                    data-reveal="image"
                     width={1370}
                     height={1148}
                     loading="lazy"
@@ -103,6 +105,7 @@ function Equipos() {
                   <img
                     src={equipoSoldadura.url}
                     alt="Equipo de soldadura con antorcha y pinza de masa"
+                    data-reveal="image"
                     width={592}
                     height={337}
                     loading="lazy"
@@ -115,6 +118,7 @@ function Equipos() {
                   <img
                     src={equipoConformado.url}
                     alt="Pulidora angular con disco de corte"
+                    data-reveal="image"
                     width={368}
                     height={368}
                     loading="lazy"

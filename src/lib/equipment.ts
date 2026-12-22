@@ -48,7 +48,7 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
         specs: "Recorrido longitudinal 56″, transversal 18″ · altura sobre mesa 19″ · mesa giratoria a 45°",
       },
       {
-        name: "Cepillo limadora",
+        name: "Cepillo limador",
         model: "Gould & Eberhardt",
         specs: "Recorrido longitudinal 16″, transversal 17″ · altura máxima sobre prensa y mesa 16″",
       },
