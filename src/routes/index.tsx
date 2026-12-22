@@ -12,7 +12,7 @@ import { ClientLogos } from "@/components/site/ClientLogos";
 import { AnimatedHeadline, CountUp } from "@/components/site/motion";
 import { DarkPanel, Eyebrow } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES } from "@/lib/catalog";
-import { SITE } from "@/lib/site";
+import { CLIENTS, SITE } from "@/lib/site";
 
 const TITLE = "SERVITEC LTDA. — Ingeniería, precisión y compromiso";
 const DESCRIPTION =
@@ -204,10 +204,23 @@ function Index() {
             </Link>
           </div>
 
-          <div data-reveal className="surface mt-14 p-6 sm:p-8 lg:p-10">
-                <h3 className="text-2xl font-semibold lg:text-3xl">Servicios</h3>
-                <ul className="mt-6 grid gap-x-10 gap-y-1 lg:grid-cols-2">
-                  {[...PRODUCTS, ...SERVICES].map((item, index) => (
+          <div className="mt-14 grid gap-6 lg:grid-cols-2">
+            {[
+              { title: "Mecanizado", items: PRODUCTS },
+              { title: "Servicios", items: SERVICES },
+            ].map((group, groupIndex) => (
+              <div
+                key={group.title}
+                data-reveal
+                data-reveal-delay={groupIndex * 140}
+                className="surface p-6 sm:p-8 lg:p-10"
+              >
+                <div className="flex items-center gap-4">
+                  <span className="index-badge">0{groupIndex + 1}</span>
+                  <h3 className="text-2xl font-semibold lg:text-3xl">{group.title}</h3>
+                </div>
+                <ul className="mt-6 space-y-1">
+                  {group.items.map((item, index) => (
                     <li
                       key={item.name}
                       data-reveal
@@ -228,6 +241,8 @@ function Index() {
                     </li>
                   ))}
                 </ul>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -318,6 +333,15 @@ function Index() {
           </h2>
         </div>
         <ClientLogos />
+        <ul className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-4">
+          {CLIENTS.filter((client) => !["Promigas", "Essentia", "Coltugs", "Reficar"].includes(client)).map((client, index) => (
+            <li key={client} data-reveal data-reveal-delay={index * 50}>
+              <div className="text-center font-display text-sm font-medium text-muted-foreground">
+                {client}
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <ClosingCta />
