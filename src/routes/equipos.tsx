@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Ruler } from "lucide-react";
 
+import equipoConformado from "@/assets/equipo-conformado.jpeg.asset.json";
+import equipoSoldadura from "@/assets/equipo-soldadura.jpeg.asset.json";
 import cortePlasma from "@/assets/corte-plasma-cnc.png.asset.json";
 import mecanizado from "@/assets/mecanizado-equipos.png.asset.json";
 import procesoMecanizado from "@/assets/mecanizado-proceso.jpeg.asset.json";
@@ -91,6 +93,30 @@ function Equipos() {
                     alt="Mesa de corte por plasma CNC cortando una lámina de acero"
                     width={1370}
                     height={1148}
+                    loading="lazy"
+                    className="h-auto w-full"
+                  />
+                </div>
+              )}
+              {group.title === "Soldadura" && (
+                <div className="media mt-6 max-w-72">
+                  <img
+                    src={equipoSoldadura.url}
+                    alt="Equipo de soldadura con antorcha y pinza de masa"
+                    width={592}
+                    height={337}
+                    loading="lazy"
+                    className="h-auto w-full"
+                  />
+                </div>
+              )}
+              {group.title === "Conformado y apoyo" && (
+                <div className="media mt-6 max-w-72">
+                  <img
+                    src={equipoConformado.url}
+                    alt="Pulidora angular con disco de corte"
+                    width={368}
+                    height={368}
                     loading="lazy"
                     className="h-auto w-full"
                   />
