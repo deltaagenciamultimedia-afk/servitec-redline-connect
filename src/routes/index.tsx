@@ -8,6 +8,7 @@ import operadorCnc from "@/assets/operador-cnc.png.asset.json";
 import torno from "@/assets/torno.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
+import { ClientLogos } from "@/components/site/ClientLogos";
 import { AnimatedHeadline, CountUp } from "@/components/site/motion";
 import { DarkPanel, Eyebrow } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES } from "@/lib/catalog";
@@ -337,10 +338,11 @@ function Index() {
             Empresas que han confiado en nuestro trabajo.
           </h2>
         </div>
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-          {CLIENTS.map((client, index) => (
+        <ClientLogos />
+        <ul className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-4">
+          {CLIENTS.filter((client) => !["Promigas", "Essentia", "Coltugs"].includes(client)).map((client, index) => (
             <li key={client} data-reveal data-reveal-delay={index * 50}>
-              <div className="surface lift flex h-20 items-center justify-center rounded-2xl px-3 text-center font-display text-lg font-medium text-muted-foreground hover:text-primary">
+              <div className="text-center font-display text-sm font-medium text-muted-foreground">
                 {client}
               </div>
             </li>
