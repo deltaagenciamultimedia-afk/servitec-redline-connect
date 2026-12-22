@@ -1,5 +1,5 @@
 import logo from "@/assets/logo-servitec-transparente.png.asset.json";
-import gear from "@/assets/servitec-engranaje.png.asset.json";
+import footerLogo from "@/assets/logo-servitec-pie.png.asset.json";
 import { cn } from "@/lib/utils";
 
 /** Full logo for light surfaces (header). */
@@ -15,12 +15,16 @@ export function Logo({ className }: { className?: string }) {
   );
 }
 
-/** Gear with a light wordmark, for dark surfaces where the steel lettering would not read. */
+/** Full metallic logo supplied for dark surfaces. */
 export function LogoOnDark({ className }: { className?: string }) {
   return (
-    <span className={cn("inline-flex items-center gap-3", className)}>
-      <img src={gear.url} alt="" width={256} height={256} loading="lazy" className="size-12" />
-      <span className="font-display text-xl font-bold tracking-[0.16em]">SERVITEC</span>
-    </span>
+    <img
+      src={footerLogo.url}
+      alt="Servitec"
+      width={1602}
+      height={450}
+      loading="lazy"
+      className={cn("h-auto w-56 max-w-full", className)}
+    />
   );
 }
