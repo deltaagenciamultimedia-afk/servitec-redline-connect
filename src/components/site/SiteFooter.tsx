@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 
-import { NAV, SITE, SOCIALS, whatsappUrl, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/site";
-import { SocialIcon, WhatsAppIcon } from "./icons";
+import { NAV, SITE, SOCIALS } from "@/lib/site";
+import { SocialIcon } from "./icons";
 import { LogoOnDark } from "./Logo";
 
 export function SiteFooter() {
@@ -56,15 +56,6 @@ export function SiteFooter() {
           <div>
             <p className="eyebrow text-ink-muted">Síguenos</p>
             <div className="mt-4 flex gap-2">
-              <a
-                href={whatsappUrl(DEFAULT_WHATSAPP_MESSAGE)}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="WhatsApp"
-                className="inline-flex size-11 items-center justify-center rounded-full border border-ink-border bg-ink-foreground/6 transition-colors hover:bg-ink-foreground hover:text-ink"
-              >
-                <WhatsAppIcon className="size-4.5" />
-              </a>
               {SOCIALS.map((social) => (
                 <a
                   key={social.id}
