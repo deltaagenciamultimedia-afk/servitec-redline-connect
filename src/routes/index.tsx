@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import hero from "@/assets/hero.jpg.asset.json";
 import heroVideo from "@/assets/servitec-portada.mp4.asset.json";
-import taller from "@/assets/taller-cnc.jpg.asset.json";
+import operadorCnc from "@/assets/operador-cnc.png.asset.json";
 import torno from "@/assets/torno.jpg.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
@@ -176,13 +176,13 @@ function Index() {
         <div data-reveal data-reveal-delay={120} className="relative lg:col-span-5">
           <div className="media">
             <img
-              src={taller.url}
-              alt="Taller de mecanizado CNC de Servitec"
+              src={operadorCnc.url}
+              alt="Operario operando centro de mecanizado CNC en el taller de Servitec"
               data-reveal="image"
               loading="lazy"
-              width={710}
-              height={846}
-              className="aspect-4/5 w-full object-cover"
+              width={1280}
+              height={1086}
+              className="aspect-4/5 w-full object-cover object-[42%_center]"
             />
           </div>
           <div className="surface absolute -bottom-6 left-5 flex items-center gap-4 px-6 py-4 shadow-lift lg:-left-8">
