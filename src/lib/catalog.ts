@@ -1,8 +1,8 @@
-import tuerca from "@/assets/p-tuerca.jpg.asset.json";
+import tuerca from "@/assets/p-tuerca-eje.png.asset.json";
+import tornillos from "@/assets/p-tornillos-tuerca.png.asset.json";
+import acople from "@/assets/p-acople-nueva.png.asset.json";
+import coupling from "@/assets/p-coupling.png.asset.json";
 import eje from "@/assets/p-eje-propela.jpg.asset.json";
-import poleas from "@/assets/p-poleas.jpg.asset.json";
-import roldanas from "@/assets/p-roldanas.jpg.asset.json";
-import acople from "@/assets/p-acople.jpg.asset.json";
 import bujes from "@/assets/p-bujes.jpg.asset.json";
 import cnc from "@/assets/s-cnc.jpg.asset.json";
 import convencional from "@/assets/s-convencional.jpg.asset.json";
@@ -19,29 +19,29 @@ export interface CatalogItem {
 
 export const PRODUCTS: ReadonlyArray<CatalogItem> = [
   {
-    name: "Tuerca para eje de propulsor",
+    name: "Tuerca para eje",
     description: "Mecanizada a medida, con rosca de precisión para sistemas de propulsión.",
     image: tuerca.url,
   },
   {
-    name: "Eje de cola y propela",
-    description: "Fabricación y mecanizado de ejes de cola, conos y cuñeros para embarcaciones.",
-    image: eje.url,
-  },
-  {
-    name: "Poleas en fundición gris",
-    description: "Fabricación y reconstrucción de poleas según plano o muestra.",
-    image: poleas.url,
-  },
-  {
-    name: "Roldanas",
-    description: "Roldanas mecanizadas en acero para sistemas de izaje y transmisión.",
-    image: roldanas.url,
+    name: "Tornillos de acero",
+    description: "Tornillería especial en acero, mecanizada según plano o muestra.",
+    image: tornillos.url,
   },
   {
     name: "Acople",
     description: "Acoples mecanizados con tolerancias ajustadas para transmisión de potencia.",
     image: acople.url,
+  },
+  {
+    name: "Coupling",
+    description: "Couplings mecanizados en acero, con bridas y roscas de precisión.",
+    image: coupling.url,
+  },
+  {
+    name: "Eje",
+    description: "Fabricación y mecanizado de ejes, conos y cuñeros para embarcaciones y equipos.",
+    image: eje.url,
   },
   {
     name: "Bujes de bronce",
