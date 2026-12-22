@@ -7,7 +7,7 @@ export function ClientLogos() {
         <span className="eyebrow text-muted-foreground">La confianza nos mueve</span>
       </div>
       <div className="client-logo-window space-y-4">
-        {[CLIENT_LOGOS.slice(0, 5), CLIENT_LOGOS.slice(5)].map((row, rowIndex) => (
+        {[CLIENT_LOGOS.slice(0, 4), CLIENT_LOGOS.slice(4)].map((row, rowIndex) => (
           <div className="client-logo-track" data-reverse={rowIndex === 1} key={rowIndex}>
             {[false, true].map((duplicate) => (
               <ul
