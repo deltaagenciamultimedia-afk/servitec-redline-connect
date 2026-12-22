@@ -1,4 +1,4 @@
-import logo from "@/assets/logo-servitec.png.asset.json";
+import logo from "@/assets/logo-servitec-horizontal.png.asset.json";
 import gear from "@/assets/servitec-engranaje.png.asset.json";
 import { cn } from "@/lib/utils";
 
@@ -8,8 +8,8 @@ export function Logo({ className }: { className?: string }) {
     <img
       src={logo.url}
       alt="Servitec"
-      width={919}
-      height={240}
+      width={1616}
+      height={466}
       className={cn("h-11 w-auto sm:h-12", className)}
     />
   );
