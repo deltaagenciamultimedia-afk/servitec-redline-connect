@@ -1,5 +1,5 @@
 import logo from "@/assets/logo-servitec-transparente.png.asset.json";
-import footerLogo from "@/assets/logo-servitec-pie.png.asset.json";
+import footerLogo from "@/assets/logo-servitec-pie-actualizado.png.asset.json";
 import { cn } from "@/lib/utils";
 
 /** Full logo for light surfaces (header). */
@@ -21,8 +21,8 @@ export function LogoOnDark({ className }: { className?: string }) {
     <img
       src={footerLogo.url}
       alt="Servitec"
-      width={1602}
-      height={450}
+      width={1626}
+      height={478}
       loading="lazy"
       className={cn("h-auto w-56 max-w-full", className)}
     />
