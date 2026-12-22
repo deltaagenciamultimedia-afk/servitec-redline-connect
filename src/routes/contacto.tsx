@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, Mail, Phone } from "lucide-react";
 import { useState, type FormEvent } from "react";
 
+import fachada from "@/assets/fachada-servitec.png.asset.json";
 import { SocialIcon, WhatsAppIcon } from "@/components/site/icons";
 import { PageHero } from "@/components/site/PageHero";
 import { Input } from "@/components/ui/input";
@@ -74,7 +75,16 @@ function Contacto() {
 
   return (
     <>
-      <PageHero eyebrow="Contacto" title="Hablemos de su proyecto.">
+      <PageHero
+        eyebrow="Contacto"
+        title="Hablemos de su proyecto."
+        image={{
+          src: fachada.url,
+          alt: "Fachada de la sede de Servitec con las certificaciones ISO 9001 e ISO 45001",
+          width: 1659,
+          height: 948,
+        }}
+      >
         <p>
           Cuéntenos qué necesita fabricar, reparar o mantener. Le respondemos directamente por el
           canal que prefiera.
