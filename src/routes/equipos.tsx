@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Ruler } from "lucide-react";
 
-import torno from "@/assets/torno.jpg.asset.json";
+import mecanizado from "@/assets/mecanizado-equipos.png.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { PageHero } from "@/components/site/PageHero";
 import { EQUIPMENT } from "@/lib/equipment";
@@ -31,10 +31,10 @@ function Equipos() {
         eyebrow="Equipos"
         title="Maquinaria lista para cada proyecto."
         image={{
-          src: torno.url,
-          alt: "Torno paralelo CW62100 en el taller de Servitec",
-          width: 1051,
-          height: 533,
+          src: mecanizado.url,
+          alt: "Proceso de mecanizado de una pieza metálica",
+          width: 1448,
+          height: 1086,
         }}
       >
         <p>
