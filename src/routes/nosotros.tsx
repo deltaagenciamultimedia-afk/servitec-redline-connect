@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Eye, Target } from "lucide-react";
 
-import fachada from "@/assets/fachada.jpg.asset.json";
+import equipo from "@/assets/equipo-servitec.png.asset.json";
 import certificaciones from "@/assets/certificaciones.jpg.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { DarkPanel, Eyebrow, PageHero } from "@/components/site/PageHero";
@@ -41,10 +41,10 @@ function Nosotros() {
         eyebrow="Nosotros"
         title="Conoce quiénes somos"
         image={{
-          src: fachada.url,
-          alt: "Fachada de la sede de Servitec",
-          width: 1067,
-          height: 551,
+          src: equipo.url,
+          alt: "Equipo de trabajo de Servitec en el taller industrial",
+          width: 1491,
+          height: 1055,
         }}
       >
         <p>
