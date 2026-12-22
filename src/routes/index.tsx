@@ -12,7 +12,7 @@ import { ClientLogos } from "@/components/site/ClientLogos";
 import { AnimatedHeadline, CountUp } from "@/components/site/motion";
 import { DarkPanel, Eyebrow } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES } from "@/lib/catalog";
-import { CLIENTS, SITE } from "@/lib/site";
+import { SITE } from "@/lib/site";
 
 const TITLE = "SERVITEC LTDA. — Ingeniería, precisión y compromiso";
 const DESCRIPTION =
@@ -333,15 +333,6 @@ function Index() {
           </h2>
         </div>
         <ClientLogos />
-        <ul className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-4">
-          {CLIENTS.filter((client) => !["Promigas", "Essentia", "Coltugs", "Reficar"].includes(client)).map((client, index) => (
-            <li key={client} data-reveal data-reveal-delay={index * 50}>
-              <div className="text-center font-display text-sm font-medium text-muted-foreground">
-                {client}
-              </div>
-            </li>
-          ))}
-        </ul>
       </section>
 
       <ClosingCta />
