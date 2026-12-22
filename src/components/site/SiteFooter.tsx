@@ -35,7 +35,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <p className="eyebrow text-ink-muted">Contacto</p>
+            <p className="eyebrow text-ink-muted">Contactos</p>
             <ul className="mt-4 space-y-2 text-sm">
               <li>
                 <a href={SITE.phoneHref} className="transition-colors hover:text-steel">
@@ -54,7 +54,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <p className="eyebrow text-ink-muted">Síganos</p>
+            <p className="eyebrow text-ink-muted">Síguenos</p>
             <div className="mt-4 flex gap-2">
               <a
                 href={whatsappUrl(DEFAULT_WHATSAPP_MESSAGE)}

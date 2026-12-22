@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import taller from "@/assets/taller-cnc.jpg.asset.json";
+import tallerCnc from "@/assets/taller-cnc-takam.png.asset.json";
 import { ClosingCta } from "@/components/site/ClosingCta";
 import { Eyebrow, PageHero } from "@/components/site/PageHero";
 import { PRODUCTS, SERVICES, type CatalogItem } from "@/lib/catalog";
@@ -62,10 +62,10 @@ function ProductosServicios() {
         eyebrow="Productos y servicios"
         title="Del plano a la pieza terminada."
         image={{
-          src: taller.url,
-          alt: "Taller de mecanizado CNC de Servitec",
-          width: 710,
-          height: 846,
+          src: tallerCnc.url,
+          alt: "Centros de mecanizado CNC TAKAM en el taller de Servitec",
+          width: 1448,
+          height: 1086,
         }}
       >
         <p>

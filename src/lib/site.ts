@@ -3,7 +3,7 @@ export const SITE = {
   tagline: "Soluciones Metalmecánicas confiables para cada proyecto.",
   closing:
     "Soluciones a medida para la industria. No solo fabricamos piezas, construimos confianza.",
-  phoneDisplay: "312 622 2604",
+  phoneDisplay: "3126222604",
   phoneHref: "tel:+573126222604",
   whatsappNumber: "573126222604",
   email: "ventas@servitecltda.com",
@@ -19,12 +19,29 @@ export const NAV = [
 
 export type SocialId = "instagram" | "facebook" | "tiktok";
 
-// Only networks with a confirmed link are listed; add Facebook and TikTok here when available.
-export const SOCIALS: ReadonlyArray<{ id: SocialId; label: string; href: string }> = [
+export const SOCIALS: ReadonlyArray<{
+  id: SocialId;
+  label: string;
+  handle: string;
+  href: string;
+}> = [
   {
     id: "instagram",
     label: "Instagram",
-    href: "https://www.instagram.com/servi_tecoficial/?hl=es",
+    handle: "@servitec_ltda",
+    href: "https://www.instagram.com/servitec_ltda/",
+  },
+  {
+    id: "facebook",
+    label: "Facebook",
+    handle: "Servitec Ltda.",
+    href: "https://www.facebook.com/profile.php?id=61595504411362&locale=es_LA",
+  },
+  {
+    id: "tiktok",
+    label: "TikTok",
+    handle: "@servitec_ltda",
+    href: "https://www.tiktok.com/@servitec_ltda",
   },
 ];
 
