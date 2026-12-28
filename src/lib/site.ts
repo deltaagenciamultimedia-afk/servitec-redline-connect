@@ -3,9 +3,9 @@ export const SITE = {
   tagline: "Soluciones metalmecánicas confiables para cada proyecto.",
   closing:
     "Soluciones a medida para la industria. No solo fabricamos piezas, construimos confianza.",
-  phoneDisplay: "3126222604",
-  phoneHref: "tel:+573126222604",
-  whatsappNumber: "573126222604",
+  phoneDisplay: "310 6576047",
+  phoneHref: "tel:+573106576047",
+  whatsappNumber: "573106576047",
   email: "ventas@servitecltda.com",
 } as const;
 

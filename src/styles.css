@@ -186,6 +186,11 @@
     -webkit-font-smoothing: antialiased;
   }
 
+  p {
+    text-align: justify;
+    text-justify: inter-word;
+  }
+
   h1,
   h2,
   h3 {
@@ -445,31 +450,11 @@
   clip-path: inset(0 0 0 0);
 }
 
-.client-logo-window {
-  overflow: hidden;
-  padding-block: 10px 24px;
-  mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
-}
-
-.client-logo-track {
-  display: flex;
-  width: max-content;
-  animation: client-logo-drift 38s linear infinite;
-}
-
-.client-logo-track[data-reverse="true"] {
-  animation-direction: reverse;
-  animation-duration: 44s;
-}
-
-.client-logo-window:hover .client-logo-track {
-  animation-play-state: paused;
-}
-
-.client-logo-group {
-  display: flex;
+.client-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
-  padding-right: 16px;
+  padding-block: 10px 24px;
 }
 
 .client-logo-card {
@@ -477,22 +462,31 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 184px;
+  min-width: 0;
+  width: 100%;
   height: 160px;
-  flex-shrink: 0;
+  padding: 12px;
 }
 
-@keyframes client-logo-drift {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+@media (min-width: 640px) {
+  .client-logo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .client-logo-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .client-logo-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .client-logo-window { mask-image: none; }
-  .client-logo-track { width: 100%; animation: none; }
-  .client-logo-group { flex-wrap: wrap; justify-content: center; padding-right: 0; width: 100%; }
-  .client-logo-group[data-duplicate="true"] { display: none; }
-  .client-logo-card { width: 150px; }
   .rise-in,
   .word-rise,
   .ken-burns,

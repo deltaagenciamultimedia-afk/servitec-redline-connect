@@ -12,7 +12,7 @@ import { DEFAULT_WHATSAPP_MESSAGE, SITE, SOCIALS, whatsappUrl } from "@/lib/site
 
 const TITLE = "Contacto — SERVITEC LTDA.";
 const DESCRIPTION =
-  "Escríbanos por WhatsApp, llámenos al 312 622 2604 o envíenos un correo para cotizar su proyecto metalmecánico.";
+  "Escríbanos por WhatsApp, llámenos al 310 6576047 o envíenos un correo para cotizar su proyecto metalmecánico.";
 
 export const Route = createFileRoute("/contacto")({
   head: () => ({
