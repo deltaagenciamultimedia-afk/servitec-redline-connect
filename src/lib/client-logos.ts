@@ -5,6 +5,9 @@ import buzca from "@/assets/cliente-nuevo-buzca.jpg.asset.json";
 import rioGrande from "@/assets/cliente-nuevo-rio-grande.jpg.asset.json";
 import astinaves from "@/assets/cliente-nuevo-astinaves.jpg.asset.json";
 import reficar from "@/assets/cliente-nuevo-reficar.jpg.asset.json";
+import ferroalquimar from "@/assets/cliente-ferroalquimar.jpg.asset.json";
+import astivik from "@/assets/cliente-astivik.png.asset.json";
+import plexa from "@/assets/cliente-plexa.jpg.asset.json";
 
 export const CLIENT_LOGOS = [
   { name: "Equiterra", src: equiterra.url },
@@ -14,4 +17,7 @@ export const CLIENT_LOGOS = [
   { name: "Naviera Río Grande", src: rioGrande.url },
   { name: "Astinaves", src: astinaves.url },
   { name: "Reficar", src: reficar.url },
+  { name: "Ferroalquimar", src: ferroalquimar.url },
+  { name: "Astivik", src: astivik.url },
+  { name: "Plexa", src: plexa.url },
 ] as const;
