@@ -34,11 +34,6 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
       },
       {
         name: "Torno paralelo",
-        model: "Imoturn Jumbo CY6266B-2000",
-        specs: "Volteo sobre bancada Ø 600 mm · 2500 mm entre copa y punto · husillo Ø 90 mm",
-      },
-      {
-        name: "Torno paralelo",
         model: "Tarnow",
         specs: "Volteo sobre bancada Ø 520 mm · 3000 mm entre copa y punto · husillo Ø 90 mm",
       },
@@ -46,11 +41,6 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
         name: "Fresadora",
         model: "Lagun FU 5",
         specs: "Recorrido longitudinal 56″, transversal 18″ · altura sobre mesa 19″ · mesa giratoria a 45°",
-      },
-      {
-        name: "Cepillo limador",
-        model: "Gould & Eberhardt",
-        specs: "Recorrido longitudinal 16″, transversal 17″ · altura máxima sobre prensa y mesa 16″",
       },
       {
         name: "Taladro semirradial",
