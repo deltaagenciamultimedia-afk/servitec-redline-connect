@@ -7,7 +7,7 @@ import bujes from "@/assets/p-bujes-bronce.png.asset.json";
 import estructuras from "@/assets/s-estructura-soldada.png.asset.json";
 import escaleras from "@/assets/s-escalera.png.asset.json";
 import barandas from "@/assets/s-barandas.png.asset.json";
-import mantenimiento from "@/assets/s-mantenimiento-propela.png.asset.json";
+import mantenimiento from "@/assets/s-mantenimiento-reparacion.png.asset.json";
 import propela from "@/assets/s-propela.png.asset.json";
 import manhole from "@/assets/s-tapa-manhole.png.asset.json";
 
