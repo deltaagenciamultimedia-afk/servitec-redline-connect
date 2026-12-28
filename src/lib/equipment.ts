@@ -10,7 +10,7 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
       {
         name: "Centro de mecanizado CNC",
         model: "Takan TE 850Q",
-        specs: "VMC 1370 Control Fanuc 0I MF Plus Capacidad de recorrido 1300*700*650 mm Altura.",
+        specs: "Rango de trabajo 800 × 500 × 500 mm",
       },
       {
         name: "Torno CNC",
