@@ -23,9 +23,9 @@ export const EQUIPMENT: ReadonlyArray<EquipmentGroup> = [
         specs: "Volteo sobre bancada Ø 660 mm · 2000 mm entre copa y punto · husillo Ø 105 mm",
       },
       {
-        name: "Torno paralelo",
-        model: "DMTG CW62100 × 4000",
-        specs: "Volteo sobre bancada Ø 1000 mm · 4000 mm entre copa y punto · husillo Ø 130 mm",
+        name: "Centro de mecanizado CNC",
+        model: "VMC 1370 Control Fanuc 0I MF Plus",
+        specs: "Capacidad de recorrido 1300*700*650 mm Altura.",
       },
       {
         name: "Torno paralelo",
