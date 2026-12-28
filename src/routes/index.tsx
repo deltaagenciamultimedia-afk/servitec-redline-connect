@@ -34,7 +34,7 @@ export const Route = createFileRoute("/")({
 
 const STATS = [
   { value: "47+", label: "Años de experiencia" },
-  { value: "ISO 9001", label: "Calidad certificada desde 2005" },
+  { value: "Certificada desde 2005", label: "" },
   { value: "ISO 45001", label: "Seguridad y salud en el trabajo" },
 ] as const;
 
