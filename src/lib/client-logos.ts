@@ -8,6 +8,9 @@ import reficar from "@/assets/cliente-nuevo-reficar.jpg.asset.json";
 import ferroalquimar from "@/assets/cliente-ferroalquimar.jpg.asset.json";
 import astivik from "@/assets/cliente-astivik.png.asset.json";
 import plexa from "@/assets/cliente-plexa.jpg.asset.json";
+import bavaria from "@/assets/cliente-bavaria.png.asset.json";
+import ferrocortes from "@/assets/cliente-ferrocortes.png.asset.json";
+import pcl from "@/assets/cliente-pcl.jpg.asset.json";
 
 export const CLIENT_LOGOS = [
   { name: "Equiterra", src: equiterra.url },
@@ -20,4 +23,7 @@ export const CLIENT_LOGOS = [
   { name: "Ferroalquimar", src: ferroalquimar.url },
   { name: "Astivik", src: astivik.url },
   { name: "Plexa", src: plexa.url },
+  { name: "Bavaria", src: bavaria.url },
+  { name: "Ferrocortes", src: ferrocortes.url },
+  { name: "PCL Productos Industriales", src: pcl.url },
 ] as const;
