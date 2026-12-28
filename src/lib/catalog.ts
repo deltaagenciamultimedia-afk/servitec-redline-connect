@@ -2,7 +2,7 @@ import tuerca from "@/assets/p-tuerca-eje.png.asset.json";
 import tornillos from "@/assets/p-tornillos-tuerca.png.asset.json";
 import acople from "@/assets/p-acople-nueva.png.asset.json";
 import coupling from "@/assets/p-coupling.png.asset.json";
-import eje from "@/assets/p-eje-nuevo.png.asset.json";
+import eje from "@/assets/p-eje-actualizado.png.asset.json";
 import bujes from "@/assets/p-bujes-bronce.png.asset.json";
 import estructuras from "@/assets/s-estructura-soldada.png.asset.json";
 import escaleras from "@/assets/s-escalera.png.asset.json";
